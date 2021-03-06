@@ -1,1 +1,1 @@
-Welcome to the AdminII-Projet wiki!
+Wiki du projet d'admin II
