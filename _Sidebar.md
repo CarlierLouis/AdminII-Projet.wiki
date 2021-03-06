@@ -1,6 +1,8 @@
 # 1) DNS public
 * <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/Analyse-DNS-public">Analyse du DNS public</a>
 * <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/Configurations-du-DNS-public">Configuration du DNS public</a>
+* <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/Documentation-du-DNS-public">Documentation du DNS public</a>
+*
 # 2) Web public
 *
 # 3) Mail
