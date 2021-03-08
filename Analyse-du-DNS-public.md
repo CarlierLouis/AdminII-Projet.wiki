@@ -1,6 +1,6 @@
 Responsable : Louis Carlier
 # Besoins techniques
-Mettre en place un service de DNS externe.<br>
+Mettre en place un service de DNS externe qui répond aux requêtes Internet externes concernant les noms et adresses d’hôtes externes de la société.<br>
 Concevoir et mettre en place un sous-domaine du domaine ephec-ti.be
 # Identification et comparaison des solutions possibles
 # Justification du choix effectué 
