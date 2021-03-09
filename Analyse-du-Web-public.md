@@ -25,4 +25,3 @@ Ce site se veut statique et doit être accessible par tous via le **portail Web 
 
 ## Site interne
 
- * Le  
