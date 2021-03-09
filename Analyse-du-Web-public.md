@@ -1,6 +1,6 @@
 # Besoins techniques
 
-Etant donné que la vente de produits ne s'effectue que en B2B l'entreprise à besoin de différents sites web pour permettre une vente optimisée aux différents utilisateurs ainsi que un accès à un outil de gestion pour les employés de l'entreprise.
+Etant donné que la vente de produits ne s'effectue que en B2B l'entreprise à besoin de différents sites web pour permettre une vente optimisée aux différents revendeurs ainsi que la présentation de leur produits aux restes des utilisateurs.
 
 ## Sites externes 
 
@@ -22,6 +22,4 @@ Etant donné que le site est dynamique il faudra également inclure un service p
 L'adresse du site vitrine est quant à elle destinée au grand public. On peut le retrouver à l'url suivante: www.woodytoys.be
 
 Ce site se veut statique et doit être accessible par tous via le **portail Web public**. Il n'a pour seule utilisation de **montrer** les produits fabriqués par l'entreprise.
-
-## Site interne
 
