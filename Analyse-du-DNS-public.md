@@ -19,4 +19,6 @@ Il possède  en conséquent une communauté ainsi qu'une documentation important
 Ce DNS est également très stable et permet d'effectuer toutes les demandes du client.
  
 # Eléments de configuration
-* Installation de BIND9<br>
+* Installation et configuration de BIND9.<br>
+* Installation et configuration du résolveur.<br>
+* Installation et configuration du SOA.
