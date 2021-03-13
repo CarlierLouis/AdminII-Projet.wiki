@@ -1,16 +1,22 @@
 Responsable : Louis Carlier
 
 # Besoins techniques
-Mettre en place un service de DNS externe qui répond aux requêtes Internet externes concernant les noms et adresses d’hôtes externes de la société.<br>
-Concevoir et mettre en place un sous-domaine du domaine ephec-ti.be.
+* Le client a besoin que différents postes de travail dans l'entreprise aient un accès à l'extérieur du réseau. Nous devons donc mettre en place un service de DNS externe qui répond aux requêtes Internet externes concernant les noms et adresses d’hôtes externes de la société.<br>
+* Concevoir et mettre en place un sous-domaine du domaine ephec-ti.be. L'entreprise possède 2 sites Webs (un portail Web public présentant ses produits, et un site de vente en ligne réservé aux revendeurs).
 
 # Identification et comparaison des solutions possibles
 
-<h3>Quel DNS ?</h3><br>
-* BIND9 :<br>
-- Le serveur DNS le plus utilisé sur Internet (80% DNS monde), spécialement sur les systèmes de type UNIX.<br>
-- Opensource. <br>
-- Stabilité. <br>
+<h3>Quel DNS ?</h3>
+1) BIND : Il remplit les deux rôles principaux de serveur DNS, agissant en tant que serveur de noms faisant autorité pour les domaines et agissant en tant que résolveur récursif dans le réseau.<br><br>
+2) CoreDNS : Il est un serveur / redirecteur DNS, écrit en Go, qui enchaîne les plugins . Chaque plugin exécute une fonction (DNS).<br><br>
+3) PowerDNS : est un serveur libre de nom de domaine sous licence GNU GPL. Il permet de gérer des noms de domaines dans une base de données PostgreSQL ou MySQL.<br><br>
+4) DNS Cloudflare : est un service DNS faisant autorité adaptée aux entreprises.<br>
 
 # Justification du choix effectué
-Nous avons choisi d'utiliser BIND9
+<h3>BIND9 (dernière version de BIND)</h3>
+Nous avons choisi d'utiliser ce serveur DNS car il est le plus utilisé sur internet (80% DNS monde), spécialement sur les systèmes de type UNIX.<br>
+Il possède  en conséquent une communauté ainsi qu'une documentation importante, ce qui est utile pour notre travail et la configuration de nos services.<br>
+Ce DNS est également très stable et permet d'effectuer toutes les demandes du client.
+ 
+# Eléments de configuration
+* Installation de BIND9<br>
