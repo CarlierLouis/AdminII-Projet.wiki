@@ -26,6 +26,6 @@
 * <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/S%C3%A9curisation-du-VoIP">Sécurisation du VoIP</a>
 # 6) Gestion du prototype
 * <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/Analyse-de-la-Gestion-du-prototype">Analyse et shéma du prototype</a>
-* <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/Configuration-de-la-Gestion-du-prototype">Configuration du prototype</a>
-* <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/Documentation-de-la-Gestion-du-prototype">Documentation du prototype</a>
-* <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/S%C3%A9curisation-de-la-Gestion-du-prototype">Sécurisation du prototype</a>
+* <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/Configuration-de-la-Gestion-du-prototype">Configuration</a>
+* <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/Documentation-de-la-Gestion-du-prototype">Documentation</a>
+* <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/S%C3%A9curisation-de-la-Gestion-du-prototype">Sécurisation</a>
