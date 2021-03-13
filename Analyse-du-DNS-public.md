@@ -13,3 +13,4 @@ Concevoir et mettre en place un sous-domaine du domaine ephec-ti.be.
 - Stabilité. <br>
 
 # Justification du choix effectué
+Nous avons choisi d'utiliser BIND9
