@@ -8,5 +8,7 @@ Cette zone contient le SOA interne, le résolveur, le site Web erp ainsi que la 
 Dans cette zone, nous avons le SOA externe, le service Mail, les 2 sites web de l'entreprise "www.woodytoys.be + 
 b2b.woodytoys.be" ainsi que le service VoIp.<br>
 * <h3>La zone où sont regroupé les différents postes de travail des différentes sections de la société : </h3>
-Cette zone se compose de plusieurs sous réseaux représentant les différentes parties "physiques" de l'entreprise.
+Cette zone se compose de plusieurs sous réseaux représentant les différentes parties "physiques" de l'entreprise.<br><br><br><br>
 # Shéma du prototype
+Nous avons décider de répartir les différents services à mettre en place sur nos 3 vps afin de séparer ceux qui doivent être accessible uniquement en interne et ceux qui doivent être acessible à la fois à l'intérieur et à l'extérieur de l'entreprise.<br><br>
+Nous avons également pris la décision de travailler avec Docker afin de "stocker" les différents éléments/services dans des conteneurs.
