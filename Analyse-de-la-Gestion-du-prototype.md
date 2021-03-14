@@ -1,7 +1,7 @@
 Responsable : Louis Carlier
 # Modélisation du réseau de WoodyToys
 ![](https://cdn.discordapp.com/attachments/675417046888218641/820706476070010920/shema-woodytoys.png)<br><br>
-Voici le shéma de notre réseau WoodyToys, il est réparti en 3 zones distinctes, chaque zone contient plusieurs éléments/services à mettre en place : <br>
+Voici le schéma de notre réseau WoodyToys, il est réparti en 3 zones distinctes, chaque zone contient plusieurs éléments/services à mettre en place : <br>
 * <h3>La zone Interne : </h3>
 Cette zone contient le SOA interne, le résolveur, le site Web erp ainsi que la base de données. <br>
 * <h3>La zone DMZ : </h3>
@@ -10,6 +10,7 @@ b2b.woodytoys.be" ainsi que le service VoIp.<br>
 * <h3>La zone où sont regroupé les différents postes de travail des différentes sections de la société : </h3>
 Cette zone se compose de plusieurs sous réseaux représentant les différentes parties "physiques" de l'entreprise.<br><br><br><br>
 # Shéma du prototype
+![](https://cdn.discordapp.com/attachments/675417046888218641/820757045014954014/shema-prototype.png)<br><br>
+Voici le schéma de notre prototype : <br><br>
 Nous avons décider de répartir les différents services à mettre en place sur nos 3 vps afin de séparer ceux qui doivent être accessible uniquement en interne et ceux qui doivent être acessible à la fois à l'intérieur et à l'extérieur de l'entreprise.<br><br>
-Nous avons également pris la décision de travailler avec Docker afin de "stocker" les différents éléments/services dans des conteneurs.<br><br>
-![](https://cdn.discordapp.com/attachments/675417046888218641/820757045014954014/shema-prototype.png)
+Nous avons également pris la décision de travailler avec Docker afin de "stocker" les différents éléments/services dans des conteneurs.<br>
