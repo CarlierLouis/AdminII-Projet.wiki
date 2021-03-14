@@ -12,5 +12,8 @@ Cette zone se compose de plusieurs sous réseaux représentant les différentes 
 # Shéma du prototype
 ![](https://cdn.discordapp.com/attachments/675417046888218641/820757045014954014/shema-prototype.png)<br><br>
 Voici le schéma de notre prototype : <br><br>
-Nous avons décider de répartir les différents services à mettre en place sur nos 3 vps afin de séparer ceux qui doivent être accessible uniquement en interne et ceux qui doivent être acessible à la fois à l'intérieur et à l'extérieur de l'entreprise.<br><br>
+Nous avons décider de répartir les différents services à mettre en place sur nos 3 vps afin de séparer ceux qui doivent être accessibles uniquement en interne et ceux qui doivent être accessibles à la fois à l'intérieur et à l'extérieur de l'entreprise :<br>
+* Le VPS de Louis regroupe les services internes.
+* Le VPS de Nicolas et celui de Lucas regroupent les services de la DMZ.
+<br>
 Nous avons également pris la décision de travailler avec Docker afin de "stocker" les différents éléments/services dans des conteneurs.<br>
