@@ -8,7 +8,7 @@ Cette zone contient le SOA interne, le résolveur, le site Web erp ainsi que la 
 Dans cette zone, nous avons le SOA externe, le service Mail, les 2 sites web de l'entreprise "www.woodytoys.be + 
 b2b.woodytoys.be" ainsi que le service VoIp.<br>
 * <h3>La zone où sont regroupé les différents postes de travail des différentes sections de la société : </h3>
-Cette zone se compose de plusieurs sous réseaux représentant les différentes parties "physiques" de l'entreprise.<br><br><br><br>
+Cette zone se compose de plusieurs sous-réseaux représentant les différentes parties "physiques" de l'entreprise.<br><br><br><br>
 # Shéma du prototype
 ![](https://cdn.discordapp.com/attachments/675417046888218641/820757045014954014/shema-prototype.png)<br><br>
 Voici le schéma de notre prototype : <br><br>
