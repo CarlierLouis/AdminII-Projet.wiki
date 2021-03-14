@@ -22,8 +22,8 @@ Pour la base de donnée, nous utilisons MySQL qui est hébergée, elle aussi, su
 
 
 ## Sources 
-https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP., consulté le 14/03/2021
+https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP, consulté le 14/03/2021
 
-https://www.cegid.com/fr/faq/quest-quun-erp/#:~:text=Un%20ERP%20(Enterprise%20Resource%20Planning,services%20op%C3%A9rationnels%20d'une%20entreprise., consulté le 14/03/2021
+https://www.cegid.com/fr/faq/quest-quun-erp/#:~:text=Un%20ERP%20(Enterprise%20Resource%20Planning,services%20op%C3%A9rationnels%20d'une%20entreprise, consulté le 14/03/2021
 
 https://httpd.apache.org/, consulté le 14/03/2021
