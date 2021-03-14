@@ -21,4 +21,4 @@ Ce DNS est également très stable et permet d'effectuer toutes les demandes du 
 # Eléments de configuration
 - [ ] Installation et configuration de BIND9.<br>
 - [ ] Installation et configuration du résolveur.<br>
-- [ ] Installation et configuration du SOA.
+- [ ] Installation et configuration du SOA externe.
