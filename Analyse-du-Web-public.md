@@ -23,3 +23,10 @@ L'adresse du site vitrine est quant à elle destinée au grand public. On peut l
 
 Ce site se veut statique et doit être accessible par tous via le **portail Web public**. Il n'a pour seule utilisation de **montrer** les produits fabriqués par l'entreprise.
 
+## Serveur
+
+Nous utiliserons Apache comme serveur.
+
+# Configuration
+
+* C Créer un conteneur apache pour chacun des sites depuis une image httpd:2.4 de DockerHub. Les reqêtes seront ecouté sur le port 8080 
