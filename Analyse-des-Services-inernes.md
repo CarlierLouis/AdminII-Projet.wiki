@@ -20,7 +20,7 @@ Le service web fonctionne sur un serveur Apache ("The Apache HTTP Server Project
 
 Pour la base de donnée, nous utilisons MySQL qui est hébergée, elle aussi, sur un serveur Apache.
 
-Tous les différents services et utilisateur de la zone interne du réseau fonctionne sur des conteneur Docker ("Docker est un logiciel libre permettant de lancer des applications dans des conteneurs logiciels").
+Tous les différents services et utilisateur de la zone interne du réseau fonctionne sur des conteneurs Docker ("Docker est un logiciel libre permettant de lancer des applications dans des conteneurs logiciels").
 
 ## Elements à mettre en place
 Résolution DNS :<br>
@@ -39,7 +39,7 @@ Intranet :<br>
 - Le site est dynamique grâce à PHP et une base de donnée (MySQL) (Nous pouvons y ajouter des éléments)<br>
 
 Postes utilisateurs :<br>
-- Les postes utilisateurs sont sur des conteneur docker<br>
+- Les postes utilisateurs sont sur des conteneurs docker<br>
 - Les différents postes ont accès aux différents services internes et externes<br>
 
 ## Sources 
