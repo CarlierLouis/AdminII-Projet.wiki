@@ -18,7 +18,7 @@ Nous avons décidé de fonctionner, pour le résolveur ainsi que le SOA, sous Bi
 
 Le service web fonctionne sur un serveur Apache ("The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards.").
 
-Pour la base de donnée, nous utilisons MySQL qui est hébergée, elle aussi, sur un serveur Apache.
+Pour la base de donnée, nous utilisons MySQL qui est hébergée, elle aussi, sur un serveur Apache. MySQL est une base de données utilisées depuis plusieurs années. Elle est facile à mettre en place. Elle est souvent mise en relation avec le serveur Apache afin de former un XAMP, WAMP ou MAMP(Linux/Windows/MacOS Apache MySQL PHP). Il est utile à la création de site web dynamique.
 
 Tous les différents services et utilisateur de la zone interne du réseau fonctionne sur des conteneurs Docker ("Docker est un logiciel libre permettant de lancer des applications dans des conteneurs logiciels").
 
