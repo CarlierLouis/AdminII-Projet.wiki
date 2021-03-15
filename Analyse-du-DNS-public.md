@@ -12,8 +12,14 @@ Responsable : Louis Carlier
 3) PowerDNS : est un serveur libre de nom de domaine sous licence GNU GPL. Il permet de gérer des noms de domaines dans une base de données PostgreSQL ou MySQL.<br><br>
 4) OpenDNS : est un service gratuit de redirection DNS. Il se consulte via deux serveurs DNS récursifs accessibles sous des IP anycast. Le service permet les corrections automatiques des noms de domaines saisis par l'utilisateur ainsi qu'un service de blocage de certaines catégories de noms de domaines. <br>
 
-<h3>Comparatif : </h3>
+<h3>Comparatif  des solutions envisagées: </h3>
 
+| DNS | Column 2 Header | Column 3 Header |
+| --------------- | --------------- | --------------- |
+| BIND | Row 1 Column 2 | Row 1 Column 3 |
+| CoreDNS | Row 2 Column 2 | Row 2 Column 3 |
+| PowerDNS | Row 3 Column 2 | Row 3 Column 3 |
+| OpenDNS | Row 3 Column 2 | Row 3 Column 3 |
 
 # Justification du choix effectué
 <h3>BIND9 (dernière version de BIND)</h3>
