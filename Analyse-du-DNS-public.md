@@ -10,7 +10,6 @@ Responsable : Louis Carlier
 1) BIND : Il remplit les deux rôles principaux de serveur DNS, agissant en tant que serveur de noms faisant autorité pour les domaines et agissant en tant que résolveur récursif dans le réseau.<br><br>
 2) CoreDNS : Il est un serveur / redirecteur DNS, écrit en Go, qui enchaîne les plugins . Chaque plugin exécute une fonction (DNS).<br><br>
 3) PowerDNS : est un serveur libre de nom de domaine sous licence GNU GPL. Il permet de gérer des noms de domaines dans une base de données PostgreSQL ou MySQL.<br><br>
-4) DNS Cloudflare : est un service DNS faisant autorité adaptée aux entreprises.<br>
 
 # Justification du choix effectué
 <h3>BIND9 (dernière version de BIND)</h3>
