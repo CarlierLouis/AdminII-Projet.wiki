@@ -22,6 +22,5 @@ Ce DNS est également très stable et permet d'effectuer toutes les demandes du 
 - [ ] Création/configuration du conteneur Docker.<br>
 - [ ] Installation et configuration de BIND9.<br>
 - [ ] Configuration du SOA externe (avec BIND9).<br>
-- [ ] Configuration du NS.<br>
 - [ ] Configuration du fichier de zone.<br>
 - [ ] ("Bonus") Fonctionnement du DNS en IPv6.<br>
