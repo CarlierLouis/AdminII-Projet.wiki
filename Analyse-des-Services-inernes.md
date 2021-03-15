@@ -14,13 +14,13 @@ Les services internes reprennent différents services. Dans le cadre de ce proje
 - D'une base de donnée
 
 ## Précision des utilisations
-Nous avons décidé de fonctionner, pour le résolveur ainsi que le SOA, sous Bind9 ("Un serveur qui héberge le service DNS est appelé "serveur de noms". Ubuntu est livré par défaut avec BIND (Berkley Internet Naming Daemon), le serveur DNS le plus utilisé sur Internet.").
+Nous avons décidé de fonctionner, pour le résolveur ainsi que le SOA, sous Bind9 ("Un serveur qui héberge le service DNS est appelé "serveur de noms". Ubuntu est livré par défaut avec BIND (Berkley Internet Naming Daemon), le serveur DNS le plus utilisé sur Internet.").<br>
 
-Le service web fonctionne sur un serveur Apache ("The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards.").
+Le service web fonctionne sur un serveur Apache ("The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards."). Le serveur Apache est souvent mis en relation avec la base de données MySQL afin de former un XAMP, WAMP ou MAMP(Linux/Windows/MacOS Apache MySQL PHP). Il est utile à la création de site web dynamique.<br>
 
-Pour la base de donnée, nous utilisons MySQL qui est hébergée, elle aussi, sur un serveur Apache. MySQL est une base de données utilisées depuis plusieurs années. Elle est facile à mettre en place. Elle est souvent mise en relation avec le serveur Apache afin de former un XAMP, WAMP ou MAMP(Linux/Windows/MacOS Apache MySQL PHP). Il est utile à la création de site web dynamique.
+La base de données MySQL a été demandée dans le cadre de ce projet.<br>
 
-Tous les différents services et utilisateur de la zone interne du réseau fonctionne sur des conteneurs Docker ("Docker est un logiciel libre permettant de lancer des applications dans des conteneurs logiciels").
+Dans le cadre d'une installation d'un prototype de ce projet nous mettons Tous les différents services et utilisateur de la zone interne du réseau sur des conteneurs Docker ("Docker est un logiciel libre permettant de lancer des applications dans des conteneurs logiciels").<br>
 
 ## Elements à mettre en place
 Résolution DNS :<br>
