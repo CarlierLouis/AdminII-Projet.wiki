@@ -20,6 +20,8 @@ Le service web fonctionne sur un serveur Apache ("The Apache HTTP Server Project
 
 Pour la base de donnée, nous utilisons MySQL qui est hébergée, elle aussi, sur un serveur Apache.
 
+Tous les différents services et utilisateur de la zone interne du réseau fonctionne sur des conteneur Docker ("Docker est un logiciel libre permettant de lancer des applications dans des conteneurs logiciels").
+
 ## Elements à mettre en place
 Résolution DNS :<br>
 - Un résolveur DNS est installé et configuré<br>
@@ -28,6 +30,17 @@ Résolution DNS :<br>
 Zone DNS interne :<br>
 - Un SOA interne est disponible<br>
 - Les différents services internes sont référencés dans la zone interne<br>
+- Une zone reverse est configurée<br>
+- La zone interne n'est pas accessible de l'extérieur<br>
+
+Intranet :<br>
+- Le site internet fournis une page HTML simple<br>
+- Il est accessible uniquement via le réseau interne<br>
+- Le site est dynamique grâce à PHP et une base de donnée (MySQL) (Nous pouvons y ajouter des éléments)<br>
+
+Postes utilisateurs :<br>
+- Les postes utilisateurs sont sur des conteneur docker<br>
+- Les différents postes ont accès aux différents services internes et externes<br>
 
 ## Sources 
 https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP, consulté le 14/03/2021
@@ -35,3 +48,5 @@ https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%2
 https://www.cegid.com/fr/faq/quest-quun-erp/#:~:text=Un%20ERP%20(Enterprise%20Resource%20Planning,services%20op%C3%A9rationnels%20d'une%20entreprise, consulté le 14/03/2021
 
 https://httpd.apache.org/, consulté le 14/03/2021
+
+https://fr.wikipedia.org/wiki/Docker_(logiciel), consulté le 15/03/2021
