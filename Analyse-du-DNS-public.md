@@ -1,4 +1,5 @@
-Responsable : Louis Carlier
+Responsable : Louis Carlier<br><br>
+Le shéma logique du réseau de l'entreprise se trouve dans la section de gestion du prototype.
 
 # Besoins techniques
 * Le client a besoin que différents postes de travail dans l'entreprise aient un accès à l'extérieur du réseau. Nous devons donc mettre en place un service de DNS externe qui répond aux requêtes Internet externes concernant les noms et adresses d’hôtes externes de la société.<br>
