@@ -14,12 +14,12 @@ Responsable : Louis Carlier
 
 <h3>Comparatif  des solutions envisagées: </h3>
 
-| DNS | Column 2 Header | Column 3 Header |
+| DNS | Serveur autoritaire | Résolveur récursif |
 | --------------- | --------------- | --------------- |
-| BIND | Row 1 Column 2 | Row 1 Column 3 |
-| CoreDNS | Row 2 Column 2 | Row 2 Column 3 |
-| PowerDNS | Row 3 Column 2 | Row 3 Column 3 |
-| OpenDNS | Row 3 Column 2 | Row 3 Column 3 |
+| BIND | Oui | Oui |
+| CoreDNS | Non | Oui |
+| PowerDNS | Non | Non |
+| OpenDNS | Non | Oui |
 
 # Justification du choix effectué
 <h3>BIND9 (dernière version de BIND)</h3>
