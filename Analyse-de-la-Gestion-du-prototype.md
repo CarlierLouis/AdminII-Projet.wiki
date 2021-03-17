@@ -14,7 +14,7 @@ Cette zone se compose de plusieurs sous-réseaux représentant les différentes 
 # Schéma du prototype
 ![](https://media.discordapp.net/attachments/675417046888218641/821775711856754718/shema-prototype.png?width=512&height=676)<br><br>
 Voici le schéma de notre prototype : <br><br>
-Nous avons décider de répartir les différents services à mettre en place sur nos 3 vps afin de séparer ceux qui doivent être accessibles uniquement en interne et ceux qui doivent être accessibles à la fois à l'intérieur et à l'extérieur de l'entreprise :<br>
+Nous avons décider de répartir les différents services à mettre en place sur nos 3 vps afin de séparer ceux qui doivent être accessibles uniquement en interne et ceux qui doivent être accessibles à la fois à l'intérieur et à l'extérieur de l'entreprise (quitte à parfois séparer certains services comme le web et la db) :<br>
 * Le VPS de Louis regroupe les services internes ainsi que les postes de travail des différentes sections de l'entreprise.
 * Le VPS de Nicolas et celui de Lucas regroupent les services de la DMZ.
 <br>
