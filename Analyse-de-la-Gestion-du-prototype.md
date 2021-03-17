@@ -18,4 +18,8 @@ Nous avons décider de répartir les différents services à mettre en place sur
 * Le VPS de Louis regroupe les services internes ainsi que les postes de travail des différentes sections de l'entreprise.
 * Le VPS de Nicolas et celui de Lucas regroupent les services de la DMZ.
 <br>
-Nous avons également pris la décision de travailler avec Docker afin de "stocker" les différents éléments/services dans des conteneurs.<br>
+Nous avons également pris la décision de travailler avec Docker afin de "stocker" les différents éléments/services dans des conteneurs.<br><br><br>
+
+# Transposabilité des configurations
+Nos différentes configurations réalisées lors de ce prototype seront facilement transposable vers la "réelle" entreprise.<br><br>
+En effet, ces différents fichiers de configuration accessibles sur notre github seront triés de manière claire en fonction du service auquel ils se rapportent.
