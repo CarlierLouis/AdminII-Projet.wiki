@@ -25,7 +25,9 @@ Responsable : Louis Carlier
 <h3>BIND9 (dernière version de BIND)</h3>
 Nous avons choisi d'utiliser ce serveur DNS car il est le plus utilisé sur internet (80% DNS monde), spécialement sur les systèmes de type UNIX.<br>
 Il possède  en conséquent une communauté ainsi qu'une documentation importante, ce qui est utile pour notre travail et la configuration de nos services.<br>
-Ce DNS est également très stable et permet d'effectuer toutes les demandes du client.
+De plus BIND est très flexible et peu être installé et utilisé sur de nombreux systèmes d'exploitation.<br>
+Ce DNS est également très stable, peut être utilisé à la fois comme serveur faisant autorité et comme résolveur récursif.<br><br>
+BIND permet donc d'effectuer toutes les demandes du client.
  
 # Eléments de configuration
 - [ ] Création/configuration du conteneur Docker.<br>
