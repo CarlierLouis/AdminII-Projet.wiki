@@ -1,4 +1,4 @@
-## Demande
+## Besoins
 Le client possède 7 locaux avec différents services. Ils sont : 
 - Le hangar
 - L'atelier de production
@@ -13,7 +13,7 @@ Les services internes reprennent différents services. Dans le cadre de ce proje
 - D'un service web pour accueillir un site web ERP (Enterprise Resource Planning : Progiciel de gestion intégré)
 - D'une base de donnée
 
-## Précision des utilisations
+## Choix et justifications
 Nous avons décidé de fonctionner, pour le résolveur ainsi que le SOA, sous Bind9 ("Un serveur qui héberge le service DNS est appelé "serveur de noms". Ubuntu est livré par défaut avec BIND (Berkley Internet Naming Daemon), le serveur DNS le plus utilisé sur Internet."). Les différentes comparaisons avec d'autres possibilités de serveur DNS sont décrites dans la section "Analyse du DNS public". Le fait d'utiliser Bind en interne et en externe permet une facilité de configuration du DNS grâce au fait que nous utilisons la même technologie. La compréhension n'en sera que plus clair pour les développeurs.<br>
 
 Le service web fonctionne sur un serveur Apache ("The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards."). Le serveur Apache est souvent mis en relation avec la base de données MySQL afin de former un XAMP, WAMP ou MAMP(Linux/Windows/MacOS Apache MySQL PHP). D'autres possibilités s'offrent à nous pour l'hébergement web : Nginx, IIS,... <br>
@@ -25,7 +25,7 @@ La base de données MySQL a été demandée dans le cadre de ce projet.<br>
 
 Dans le cadre d'une installation d'un prototype de ce projet nous mettons Tous les différents services et utilisateur de la zone interne du réseau sur des conteneurs Docker ("Docker est un logiciel libre permettant de lancer des applications dans des conteneurs logiciels").<br>
 
-## Elements à mettre en place
+## Eléments à mettre en place
 Résolution DNS :<br>
 - Un résolveur DNS est installé et configuré<br>
 - La résolution DNS n'est pas accessible par des machines externes<br>
