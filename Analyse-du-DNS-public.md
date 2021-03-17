@@ -14,12 +14,12 @@ Responsable : Louis Carlier
 
 <h3>Comparatif  des solutions envisagées: </h3>
 
-| DNS | Serveur autoritaire | Résolveur récursif | Sécurisation | Documentation | OS supportés |
-| --------------- | --------------- | --------------- | --------------- | --------------- | --------------- |
-| BIND | Oui | Oui |  | ++ | ++ |
-| CoreDNS | Non | Oui | | | |
-| PowerDNS | Non | Non | ++ | | |
-| OpenDNS | Non | Oui | |  | |
+| DNS | Serveur autoritaire | Résolveur récursif | Sécurisation | Documentation | OS supportés | Facilité de configuration |
+| --------------- | --------------- | --------------- | --------------- | --------------- | --------------- | --------------- |
+| BIND | Oui | Oui |  | ++ | ++ | |
+| CoreDNS | Non | Oui | | | | |
+| PowerDNS | Non | Non | ++ | | | ++ |
+| OpenDNS | Non | Oui | |  | | |
 
 # Justification du choix effectué
 <h3>BIND9 (dernière version de BIND)</h3>
