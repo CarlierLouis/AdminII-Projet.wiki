@@ -10,6 +10,11 @@ Il faut implémenter une adresse contact@wt1-1.ephec-ti.be.<br>
 Pour le serveur lui-même, il doit intégrer 2 protocoles : IMAP/POP3 et SMTP (IMAP stocke un mail sur le serveur, POP3 récupère les nouveaux mails reçus et 
  SMTP transfère les mails entre les serveurs distants).
 
+## Choix et justifications
+
+Pour les protocoles IMAP et POP3, il existe beaucoup de possibilités différentes mais il existe certains service mail qui reprennent plusieurs des protocoles en un. En voici deux : Dovecot et Courier Mail Server.<br>
+- Dovecot est un serveur IMAP et POP3. Il est très réputé pour son service IMAP qui est utilisé à plus de 57% dans le mon (plus de 3 millions de machines). Il offre plusieurs méthodes d'identification comme par exemple NTLM de chez Microsoft, ce qui le rend plus fiable.
+- Courier Mail Server est un serveur qui offre les protocoles IMAP, POP3 et SMTP
 ## Sources
 https://support.mozilla.org/fr/kb/differences-imap-pop3#:~:text=IMAP%20et%20POP3%20sont%20des,sont%20conserv%C3%A9s%20sur%20le%20serveur.&text=POP3%20%3A%20les%20nouveaux%20messages%20entrants,de%20r%C3%A9ception)%20sur%20le%20serveur, consulté le 17/03/2021
 
@@ -19,3 +24,4 @@ https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol, consulté le 17/03/
 
 
 
+ 
