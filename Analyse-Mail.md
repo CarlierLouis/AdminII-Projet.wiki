@@ -17,11 +17,11 @@ Pour les protocoles IMAP et POP3, il existe beaucoup de possibilités différent
 
 Nous avons donc choisi Dovecot pour les deux protocoles.<br>
 
-Pour le protocole SMTP, nous avons choisi le service Postfix car il est l'outil intégré à Dovecot. Mais il existe d'autres possibilités comme : Exim, Sendmail ou Qmail.<br>
+Pour le protocole SMTP, nous avons choisi le service Postfix car il est l'outil intégré à Dovecot et est utilisé dans beaucoup de systèmes d'exploitations. Mais il existe d'autres possibilités comme : Exim, Sendmail ou Qmail.<br>
 - Exim est un service devenu populaire grâce au système d'ACL (Access Control List) permettant la limitation d'accès à différents points de réseaux définis. Cela permet d'éviter toute sorte d'attaque de piratage à l'intérieur même d'un réseau. Il intègre une bibliothèque PCRE ("Perl Compatible Regular Expression : expressions régulières compatibles avec le langage Perl") qui est devenue populaire dans d'autres systèmes grâce à Perl qui est un language très puissant.<br>
 - SendMail est un service qui a été critiqué comme lent, complexe et difficile à maintenir mais il a été très populaire (près de 12%) en 2007. A l'heure actuelle il se place 3ème derrière Exim et Postfix. Ici, nous cherchons à mettre en place un système facile et peu exigeant dans la maintenance.<br>
 - Qmail est un service qui est simple d'utilisation et sécurisé. Les versions présentes sont les versions 1.03 (proviendrais de 1998) et 1.06 (2007). Cela rend le choix plus simple de par le fait que l'état actuel du programme n'est peut-être plus sûr. Leur site internet est très simpliste et relate une dernière date de 2005.<br>
--Postfix est un service 
+-Postfix est un service qui est donné sous licence libre d'IBM. Il est le système de mail par défaut de plusieurs systèmes d'exploitation comme Mac OS X, Linux ou encore AIX (IBM).
 
 ## Sources
 https://support.mozilla.org/fr/kb/differences-imap-pop3#:~:text=IMAP%20et%20POP3%20sont%20des,sont%20conserv%C3%A9s%20sur%20le%20serveur.&text=POP3%20%3A%20les%20nouveaux%20messages%20entrants,de%20r%C3%A9ception)%20sur%20le%20serveur, consulté le 17/03/2021
@@ -39,3 +39,5 @@ https://fr.wikipedia.org/wiki/Sendmail, consulté le 18/03/2021
 http://www.qmail.org/, consulté le 18/03/2021
 
 https://fr.wikipedia.org/wiki/Qmail, consulté le 18/03/2021
+
+http://www.postfix.org/start.html, consulté le 18/03/2021
