@@ -3,7 +3,7 @@ Le service mail fournit une adresse mail à chacun des employé sous la forme de
 - contact@woodytoys.be qui est l'adresse du secrétariat<br>
 - b2b@woodytoys.be est l'adresse pour les commerciaux<br>
 
-Les employés peuvent avoir accès à leurs mail via un client mail dans l'entreprise comme en-dehors<br>
+Les employés peuvent avoir accès à leurs mail via un client mail dans l'entreprise comme en-dehors. Nous avons donc besoin d'un MUA (Mail User Agent).<br>
 
 Il faut implémenter une adresse contact@wt1-1.ephec-ti.be.<br>
 
@@ -12,7 +12,7 @@ Pour le serveur lui-même, il doit intégrer 2 protocoles : IMAP/POP3 et SMTP (I
 ## Choix et justifications
 
 Pour les protocoles IMAP et POP3, il existe beaucoup de possibilités différentes mais il existe certains service mail qui reprennent plusieurs des protocoles en un. En voici deux : Dovecot et Courier Mail Server.<br>
-- Dovecot est un serveur IMAP et POP3. Il est très réputé pour son service IMAP qui est utilisé à plus de 57% dans le mon (plus de 3 millions de machines). Il offre plusieurs méthodes d'identification comme par exemple NTLM de chez Microsoft, ce qui le rend plus fiable. Il est simple d'utilisation, peut être vite mis en place et utilise peu de capacité de mémoire. <br>
+- Dovecot est un serveur IMAP et POP3. Il est très réputé pour son service IMAP qui est utilisé à plus de 57% dans le mon (plus de 3 millions de machines). Il offre plusieurs méthodes d'identification comme par exemple NTLM de chez Microsoft, ce qui le rend plus fiable. Il est simple d'utilisation, peut être vite mis en place et utilise peu de capacité de mémoire. Il intègre un MUA.<br>
 - Courier Mail Server est un serveur qui offre les protocoles IMAP, POP3, ESMTP et SMAP (Simple Mail Access Protocol). Il est moins utilisé car son utilisation est plus simple : "It is best known for its IMAP server component.".<br>
 
 Nous avons donc choisi Dovecot pour les deux protocoles.<br>
