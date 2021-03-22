@@ -17,8 +17,10 @@ Les services internes reprennent différents services. Dans le cadre de ce proje
 <h3>1) DNS</h3>
 Pour le service DNS, nous avons besoin d'un résolveur ainsi que d'un SOA interne. Bind9 : "Un serveur qui héberge le service DNS est appelé "serveur de noms". Ubuntu est livré par défaut avec BIND (Berkley Internet Naming Daemon), le serveur DNS le plus utilisé sur Internet.". Les différentes comparaisons avec d'autres possibilités de serveur DNS sont décrites dans la section "Analyse du DNS public".<br>
 
-<h3>2) Serveur Web</h3>
-- Apache : "The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards.". Le serveur Apache est souvent mis en relation avec la base de données MySQL afin de former un XAMP, WAMP ou MAMP(Linux/Windows/MacOS Apache MySQL PHP). D'autres possibilités s'offrent à nous pour l'hébergement web : Nginx, IIS,... <br>
+<h3>2) Serveur Web</h3><br>
+Plusieurs possibilités s'offrent à nous : Apache, Nginx et IIS.<br>
+
+- Apache : "The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards.". Le serveur Apache est souvent mis en relation avec la base de données MySQL afin de former un XAMP, WAMP ou MAMP(Linux/Windows/MacOS Apache MySQL PHP).<br>
 
 - Nginx est un service d'hébergement web open-source, tout comme Apache. Il est le deuxième serveur Web le plus utilisé juste après Apache. Il augmente dans sa popularité de plus en plus et a déjà dépassé Apache sur certains critères.<br>
 
@@ -29,12 +31,10 @@ La base de données MySQL a été demandée dans le cadre de ce projet.<br>
 
 ## Justifications
 <h3>1) DNS</h3>
-Nous avons décidé de fonctionner, pour le résolveur ainsi que le SOA, sous Bind9 ("Un serveur qui héberge le service DNS est appelé "serveur de noms". Ubuntu est livré par défaut avec BIND (Berkley Internet Naming Daemon), le serveur DNS le plus utilisé sur Internet."). Les différentes comparaisons avec d'autres possibilités de serveur DNS sont décrites dans la section "Analyse du DNS public". Le fait d'utiliser Bind en interne et en externe permet une facilité de configuration du DNS grâce au fait que nous utilisons la même technologie. La compréhension n'en sera que plus clair pour les développeurs.<br>
+Bind permet la configuration d'un résolveur et d'un SOA, ce qui limite la quantité de service différents à mettre en place. Le fait d'utiliser Bind en interne et en externe permet une facilité de configuration du DNS grâce au fait que nous utilisons la même technologie. La compréhension n'en sera que plus clair pour les développeurs.<br>
 
 <h3>2) Serveur Web</h3>
-Le service web fonctionne sur un serveur Apache ("The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards."). Le serveur Apache est souvent mis en relation avec la base de données MySQL afin de former un XAMP, WAMP ou MAMP(Linux/Windows/MacOS Apache MySQL PHP).<br>
-- Nginx est un service d'hébergement web open-source, tout comme Apache. Il est le deuxième serveur Web le plus utilisé juste après Apache. Il augmente dans sa popularité de plus en plus et a déjà dépassé Apache sur certains critères.<br>
-- IIS est développé par Microsoft et est incorporé à Windows. Il est développé en "ASP"/"ASP.NET". Il est le troisième service web le plus utilisé. Il est donc un outil réservé à l'utilisation de Windows. Nous utilisons un système Linux donc, il ne rentre pas dans nos critères d'acceptations.<br>
+Apache est un serveur Web qui est fiable et stable. Sa mise en place est peu laborieuse. Sa communauté est grande de part sa longévité ce qui permet, en cas de problèmes, une résolution plus rapide.<br>
 
 ## Eléments à mettre en place
 Résolution DNS :<br>
