@@ -23,10 +23,45 @@ L'adresse du site vitrine est quant à elle destinée au grand public. On peut l
 
 Ce site se veut statique et doit être accessible par tous via le **portail Web public**. Il n'a pour seule utilisation de **montrer** les produits fabriqués par l'entreprise.
 
-## Serveur
+## Serveur web
 
-Nous utiliserons Apache comme serveur.
+### Solutions possibles 
 
-# Configuration
+Il existe plusieurs  type de serveurs webs disponibles sur le marché : 
+ 1. Apache HTTP Server Architecture 
+ 2. Nginx Architecture
+ 3. IIS Architecture 
 
-* C Créer un conteneur apache pour chacun des sites depuis une image httpd:2.4 de DockerHub. Les reqêtes seront ecouté sur le port 8080 
+### Comparatif
+
+Nous évaluerons les différentes possibilités selon 6 critères 
+1. Sa sécurité
+2. Sa gestion du trafique
+3. Son support/documentation
+4. Performance
+5. Sa flexibilité
+6. Usage Mémoire
+
+En terme de sécurité les 3 serveurs web ne sont plus à défendre. Ils sont en effet grandement utilisé dans le monde du web ( plus de 70 % selon le site W3Techs) et sont donc fortement sécurisé. 
+
+Quand on parle de gestion de trafic, on parle de combien de connexions simultanées est capable de géré un serveur. Nginx et Apache ont des performances bien plus élevées que le serveur de Windows ISS. Nginx vient remplir les lacunes de Apache dans sa gestion de trafic comme vous montre l'image de gestion de trafic dans les sources plus bas dans l'analyse.
+
+Pour ce qui est de la documentation/communauté, de nouveau IIS étant un software propriétaire (Windows) n'a pas une documentation aussi facile d'accès et une communauté large comme celle de Nginx et Apache.
+
+En terme de performance selon le blog de hackr.io, Nginx serait 2.5 x plus rapides que Apache pour un site statique selon un test sur 1000 connexions simultanées. Par contre pour ce qui est du contenu dynamique, Apache et Nginx ont une performance similaire... Une des raisons probables est que le temmps de gestion se passe surtout sur l'environnement PHP plutôt que le serveur Web. 
+
+Grâce à l'utilisation de modules, Apache peut depuis longtemps être très flexible et s'adapter aux différents besoins du client (Plus de 60 modules sont disponibles et d'autre encore sont disponibles sur le Net). Apache permet également, grâce au .htaccess, aux utilisateurs non-privilégié de modifier/contrôler certains aspects du site sans en devoir modifier la configuration principal. Il est plus facile à installer et à configurer qu'un serveur Nginx. Nginx quant à lui ne permets pas l'ajout de modules officiellement même s'il est possible d'en rajouter via des tiers non officiels.
+
+Nginx et Apache ont l'avantage d'être multiplateformes là ou IIS ne fonctionne que sous Windows.
+
+# Sources utilisés 
+
+#### Gestion de traffic
+
+![Performance Impact Ngix vs Apache](https://kinsta.com/wp-content/uploads/2019/06/performance-impact-nginx-vs-apache.png) 
+
+[hackr.io ](https://hackr.io/blog/nginx-vs-apache#:~:text=NGINX%20performs%202.5%20times%20faster,fast%20and%20consumed%20less%20memory.)
+
+[W3Tech ](https://w3techs.com/technologies/comparison/ws-apache,ws-microsoftiis,ws-nginx)
+
+[Nginx vs Apache](https://kinsta.com/blog/nginx-vs-apache/#apache)
