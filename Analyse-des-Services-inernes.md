@@ -24,10 +24,13 @@ Plusieurs possibilités s'offrent à nous : Apache, Nginx et IIS.<br>
 
 - Nginx est un service d'hébergement web open-source, tout comme Apache. Il est le deuxième serveur Web le plus utilisé juste après Apache. Il augmente dans sa popularité de plus en plus et a déjà dépassé Apache sur certains critères.<br>
 
-- IIS est développé par Microsoft et est incorporé à Windows. Il est développé en "ASP"/"ASP.NET". Il est le troisième service web le plus utilisé. Il est donc un outil réservé à l'utilisation de Windows. Nous utilisons un système Linux donc, il ne rentre pas dans nos critères d'acceptations.<br>
+- IIS est développé par Microsoft et est incorporé à Windows. Il est développé en "ASP"/"ASP.NET". Il est le troisième service web le plus utilisé. Il est donc un outil réservé à l'utilisation de Windows.<br>
 
 <h3>3) Base de données</h3>
 La base de données MySQL a été demandée dans le cadre de ce projet.<br>
+
+<h3>4) Web ERP</h3>
+Le site web interne au réseau de l'entreprise doit est dynamique, ce qui veut dire une utilisation en temps réel de la base de données. PHP est un langage utilisé dans le développement web. Il va donc nous aider à intérargir avec la base de données.
 
 ## Justifications
 <h3>1) DNS</h3>
