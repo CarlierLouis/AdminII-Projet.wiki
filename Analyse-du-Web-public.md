@@ -54,6 +54,10 @@ Grâce à l'utilisation de modules, Apache peut depuis longtemps être très fle
 
 Nginx et Apache ont l'avantage d'être multiplateformes là ou IIS ne fonctionne que sous Windows.
 
+# Conclusion
+
+Nous avons décidé d'utiliser Apache comme serveur Web . En effet, il correspond parfaitement aux besoins de notre client, Woodytoys. Etant donné que les sites de l'entreprise sont codés en HTML/CSS (statique) ainsi que en PHP/MySQL (dynamique), Apache n'a aucun problème à gérer ces derniers. 
+
 # Sources utilisés 
 
 #### Gestion de traffic
