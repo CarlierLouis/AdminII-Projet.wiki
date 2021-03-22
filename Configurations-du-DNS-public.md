@@ -5,9 +5,9 @@ Construction de l'image docker :<br>
 `docker build -t sameersbn/bind github.com/sameersbn/docker-bind`<br>
 
 Ensuite nous lançons le conteneur lié à cette image : <br>
-`docker run --name bind -d --restart=always \
-  --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp \
-  --volume /srv/docker/bind:/data \
+`docker run --name bind -d --restart=always 
+  --publish 53:53/tcp --publish 53:53/udp --publish 10000:10000/tcp 
+  --volume /srv/docker/bind:/data 
   sameersbn/bind` <br>
 
 Enfin, commençons la configuration : <br>
