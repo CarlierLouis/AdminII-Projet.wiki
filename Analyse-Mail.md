@@ -5,7 +5,7 @@ Le service mail fournit une adresse mail à chacun des employé sous la forme de
 
 Les employés peuvent avoir accès à leurs mail via un client mail dans l'entreprise comme en-dehors. Nous avons donc besoin d'un MUA (Mail User Agent).<br>
 
-Il faut implémenter une adresse contact@wt1-1.ephec-ti.be.<br>
+Il faut implémenter une adresse contact@l1-1.ephec-ti.be.<br>
 
 Pour le serveur lui-même, il doit intégrer 2 protocoles : IMAP/POP3 et SMTP (IMAP stocke un mail sur le serveur, POP3 récupère les nouveaux mails reçus et SMTP transfère les mails entre les serveurs distants).
 
