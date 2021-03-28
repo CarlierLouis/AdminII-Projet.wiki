@@ -58,3 +58,5 @@ http://www.postfix.org/start.html, consulté le 18/03/2021
 https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/, consulté le 22/03/2021
 
 https://www.dovecot.org/, consulté le 28/03/2021
+
+https://www.hostinger.fr/tutoriels/mail-pop3-smtp-imap, consulté le 28/03/2021
