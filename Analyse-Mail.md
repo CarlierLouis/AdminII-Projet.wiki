@@ -12,7 +12,7 @@ Pour le serveur lui-même, il doit intégrer 2 protocoles : IMAP/POP3 et SMTP (I
 ## Possibilités
 
 <h3>1) IMAP et POP3</h3><br>
-Pour les protocoles IMAP et POP3, il existe beaucoup de possibilités différentes mais il existe certains service mail qui reprennent plusieurs des protocoles en un. En voici deux : Dovecot et Courier Mail Server.<br>
+Pour les protocoles IMAP et POP3, il existe beaucoup de possibilités différentes mais il certains d'entre eux reprennent les deux protocoles en un. En voici deux : Dovecot et Courier Mail Server.<br>
 
 - Dovecot est un serveur IMAP et POP3. Il est très réputé pour son service IMAP qui est utilisé à plus de 57% dans le monde (plus de 3 millions de machines). Il offre plusieurs méthodes d'identification comme par exemple NTLM de chez Microsoft (protocole), ce qui le rend plus fiable. Il est simple d'utilisation, peut être vite mis en place et utilise peu de capacité de mémoire. Il intègre un MUA.<br>
 
