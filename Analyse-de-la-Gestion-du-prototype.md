@@ -1,6 +1,6 @@
 Responsable : Louis Carlier
 # Modélisation du réseau de WoodyToys
-![](https://user-images.githubusercontent.com/63374771/112750456-fe714780-8fc8-11eb-95e3-40243db9fa02.png)<br><br>
+![](https://user-images.githubusercontent.com/63374771/112752577-02569700-8fd4-11eb-9b9b-cae28d4ae071.png)<br><br>
 Voici le schéma de notre réseau WoodyToys, il est réparti en 3 zones distinctes, chaque zone contient plusieurs éléments/services à mettre en place : <br>
 * <h3>La zone Interne : </h3>
 C'est la zone la plus sécurisée du réseau, dans celle-ci se trouve les services internes ainsi que les données les plus sensibles de l'entreprise.<br><br>
