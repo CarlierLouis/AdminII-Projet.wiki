@@ -31,7 +31,7 @@ Pour le protocole SMTP, il existe beaucoup de possibilités comme : Exim, Sendma
 
 ## Justifications
 <h3>IMAP et POP3</h3><br>
-Nou avons... <br>
+Nous avons avons choisi Dovecot pour sa popularité ainsi que son atout de regrouper les deux protocoles présents. Sa sécurité comprend plusieurs protocoles dont SSL, ce qui permet une meilleure fiabilité.<br>
 
 <h3>2) SMTP</h3><br>
 Pour le protocole SMTP, nous avons choisi le service Postfix car il est l'outil intégré à Dovecot et est utilisé dans beaucoup de systèmes d'exploitations.
@@ -56,3 +56,5 @@ https://fr.wikipedia.org/wiki/Qmail, consulté le 18/03/2021
 http://www.postfix.org/start.html, consulté le 18/03/2021
 
 https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/, consulté le 22/03/2021
+
+https://www.dovecot.org/, consulté le 28/03/2021
