@@ -13,14 +13,20 @@ Pour le serveur lui-même, il doit intégrer 2 protocoles : IMAP/POP3 et SMTP (I
 
 <h3>1) IMAP et POP3</h3><br>
 Pour les protocoles IMAP et POP3, il existe beaucoup de possibilités différentes mais il existe certains service mail qui reprennent plusieurs des protocoles en un. En voici deux : Dovecot et Courier Mail Server.<br>
+
 - Dovecot est un serveur IMAP et POP3. Il est très réputé pour son service IMAP qui est utilisé à plus de 57% dans le monde (plus de 3 millions de machines). Il offre plusieurs méthodes d'identification comme par exemple NTLM de chez Microsoft (protocole), ce qui le rend plus fiable. Il est simple d'utilisation, peut être vite mis en place et utilise peu de capacité de mémoire. Il intègre un MUA.<br>
+
 - Courier Mail Server est un serveur qui offre les protocoles IMAP, POP3, ESMTP et SMAP (Simple Mail Access Protocol). Il est moins utilisé car son utilisation est plus simple : "It is best known for its IMAP server component.".<br>
 
 <h3>2) SMTP</h3><br>
-Pour le protocole SMTP, nous avons choisi le service Postfix car il est l'outil intégré à Dovecot et est utilisé dans beaucoup de systèmes d'exploitations. Mais il existe d'autres possibilités comme : Exim, Sendmail ou Qmail.<br>
+Pour le protocole SMTP, il existe beaucoup de possibilités comme : Exim, Sendmail, Qmail ou Postfix.<br>
+
 - Exim est un service devenu populaire grâce au système d'ACL (Access Control List) permettant la limitation d'accès à différents points de réseaux définis. Cela permet d'éviter toute sorte d'attaque de piratage à l'intérieur même d'un réseau. Il intègre une bibliothèque PCRE ("Perl Compatible Regular Expression : expressions régulières compatibles avec le langage Perl") qui est devenue populaire dans d'autres systèmes grâce à Perl qui est un language très puissant.<br>
+
 - SendMail est un service qui a été critiqué comme lent, complexe et difficile à maintenir mais il a été très populaire (près de 12%) en 2007. A l'heure actuelle il se place 3ème derrière Exim et Postfix. Ici, nous cherchons à mettre en place un système facile et peu exigeant dans la maintenance.<br>
+
 - Qmail est un service qui est simple d'utilisation et sécurisé. Les versions présentes sont les versions 1.03 (proviendrais de 1998) et 1.06 (2007). Cela rend le choix plus simple de par le fait que l'état actuel du programme n'est peut-être plus sûr. Leur site internet est très simpliste et relate une dernière date de 2005.<br>
+
 - Postfix est un service qui est donné sous licence libre d'IBM. Il est le système de mail par défaut de plusieurs systèmes d'exploitation comme Mac OS X, Linux ou encore AIX (IBM).
 
 ## Justifications
