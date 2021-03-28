@@ -39,7 +39,7 @@ Le site web interne au réseau de l'entreprise doit est dynamique, ce qui veut d
 Bind permet la configuration d'un résolveur et d'un SOA, ce qui limite la quantité de service différents à mettre en place. Le fait d'utiliser Bind en interne et en externe permet une facilité de configuration du DNS grâce au fait que nous utilisons la même technologie. La compréhension n'en sera que plus clair pour les développeurs.<br>
 
 <h3>2) Serveur Web</h3>
-Apache est un serveur Web qui est fiable et stable. Sa mise en place est peu laborieuse. Sa communauté est grande de part sa longévité ce qui permet, en cas de problèmes, une résolution plus rapide.<br>
+Apache est un serveur Web qui est fiable et stable. Sa mise en place est peu laborieuse. Sa communauté est grande de par sa longévité ce qui permet, en cas de problèmes, une résolution plus rapide.<br>
 
 ## Eléments à mettre en place
 Résolution DNS :<br>
