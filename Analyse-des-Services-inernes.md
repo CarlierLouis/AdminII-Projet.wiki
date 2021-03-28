@@ -13,6 +13,8 @@ Les services internes reprennent différents services. Dans le cadre de ce proje
 - D'un service web pour accueillir un site web ERP (Enterprise Resource Planning : Progiciel de gestion intégré)
 - D'une base de donnée
 
+L'attribution des adresses IP locales des différents clients présents dans le sous-réseau est géré par un serveur interne DHCP (Dynamic Host Configuration Protocol). Les adresses des serveurs sont statiques donc n'entraîne aucun besoin de configuration dynamique.
+
 ## Possibilités
 <h3>1) DNS</h3>
 Pour le service DNS, nous avons besoin d'un résolveur ainsi que d'un SOA interne. Bind9 : "Un serveur qui héberge le service DNS est appelé "serveur de noms". Ubuntu est livré par défaut avec BIND (Berkley Internet Naming Daemon), le serveur DNS le plus utilisé sur Internet.". Les différentes comparaisons avec d'autres possibilités de serveur DNS sont décrites dans la section "Analyse du DNS public".<br>
