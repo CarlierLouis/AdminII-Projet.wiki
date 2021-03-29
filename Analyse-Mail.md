@@ -27,7 +27,7 @@ Pour le protocole SMTP, il existe beaucoup de possibilités comme : Exim, Sendma
 
 - Qmail est un service qui est simple d'utilisation et sécurisé. Les versions présentes sont les versions 1.03 (proviendrais de 1998) et 1.06 (2007). Cela rend le choix plus simple de par le fait que l'état actuel du programme n'est peut-être plus sûr. Leur site internet est très simpliste et relate une dernière date de 2005.<br>
 
-- Postfix est un service qui est donné sous licence libre d'IBM. Il est le système de mail par défaut de plusieurs systèmes d'exploitation comme Mac OS X, Linux ou encore AIX (IBM).
+- Postfix est un service qui est donné sous licence libre d'IBM. Il est le système de mail par défaut de plusieurs systèmes d'exploitation comme Mac OS X, Linux ou encore AIX (IBM). C'est un MTA (Mail Transfer Agent : logiciel pour serveur de transmission de courriers électroniques). Il est très sécurisé  grâce à son accès difficile au "root" (administateur) du serveur pour les hackeurs.
 
 ## Justifications
 <h3>IMAP et POP3</h3><br>
@@ -60,3 +60,5 @@ https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/, consul
 https://www.dovecot.org/, consulté le 28/03/2021
 
 https://www.hostinger.fr/tutoriels/mail-pop3-smtp-imap, consulté le 28/03/2021
+
+http://linuxconsultant.info/tutorials/linux-mail-server-software.html#:~:text=Postfix%20is%20possibly%20the%20fastest,for%20instance%20Sendmail%20or%20Exim; consulté le 29/03/2021
