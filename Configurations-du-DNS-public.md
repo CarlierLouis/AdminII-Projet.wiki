@@ -10,4 +10,5 @@ Ensuite nous lançons le conteneur lié à cette image : <br>
   --volume /srv/docker/bind:/data 
   sameersbn/bind` <br>
 
-Enfin, commençons la configuration : <br>
+## Configuration
+Lancer le serveur : ````named -c /etc/bind/named.conf -g```
