@@ -1,17 +1,20 @@
 ## Installation
-Premièrement nous installons une image docker ayant Bind installé dessus. Nous avons pris en premier choix (qui pourrait changer) une image provenant de sameersbn/bind.
+Premièrement nous installons une image docker ayant Bind installé dessus.
 
-Construction de l'image docker :<br>
-`docker build -t sameersbn/bind github.com/sameersbn/docker-bind`<br>
+Le Dockerfile du DNS publique :<br>
 
-Ensuite nous lançons le conteneur lié à cette image : <br>
+```
+
+```
+
+Nous lançons le conteneur lié à l'image de bind9 <br>
 
 ```
 docker run \
         --name=bind9 \
         --restart=always \
-        --publish 53:53/udp \
-        --publish 53:53/tcp \
+        --publish 3000:3000/udp \
+        --publish 3000:3000/tcp \
         --publish 127.0.0.1:953:953/tcp \
         --volume /etc/bind \
         --volume /var/cache/bind \
@@ -22,4 +25,6 @@ docker run \
 <br>
 
 ## Configuration
-Lancer le serveur : `named -c /etc/bind/named.conf -g`
+
+
+Pour lancer le serveur : `named -c /etc/bind/named.conf -g`
