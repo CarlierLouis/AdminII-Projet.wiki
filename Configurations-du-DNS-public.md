@@ -6,7 +6,7 @@ Construction de l'image docker :<br>
 
 Ensuite nous lançons le conteneur lié à cette image : <br>
 
-`docker run \
+```docker run \
 
         --name=bind9 \
         --restart=always \
@@ -17,7 +17,7 @@ Ensuite nous lançons le conteneur lié à cette image : <br>
         --volume /var/cache/bind \
         --volume /var/lib/bind \
         --volume /var/log \
-        internetsystemsconsortium/bind9:9.11` 
+        internetsystemsconsortium/bind9:9.11```
 <br>
 
 ## Configuration
