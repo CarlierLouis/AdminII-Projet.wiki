@@ -17,7 +17,8 @@ docker run \
         --volume /var/cache/bind \
         --volume /var/lib/bind \
         --volume /var/log \
-        internetsystemsconsortium/bind9:9.11```
+        internetsystemsconsortium/bind9:9.11
+```
 <br>
 
 ## Configuration
