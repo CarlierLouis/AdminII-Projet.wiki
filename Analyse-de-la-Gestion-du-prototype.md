@@ -12,7 +12,7 @@ b2b.woodytoys.be" ainsi que le service VoIp.<br>
 * <h3>La zone où sont regroupé les différents postes de travail des différentes sections de la société : </h3>
 Cette zone se compose de plusieurs sous-réseaux représentant les différentes parties "physiques" de l'entreprise (atelier, direction ,commerciaux ,compta, secrétariat).<br><br><br><br>
 # Schéma du prototype
-![](https://user-images.githubusercontent.com/63374771/112750473-16e16200-8fc9-11eb-9327-585f2af229b0.png)<br><br>
+![](https://user-images.githubusercontent.com/63374771/114979445-2860b000-9e8b-11eb-9521-c6274e2d793c.png)<br><br>
 Voici le schéma de notre prototype : <br><br>
 Nous avons décider de répartir les différents services à mettre en place sur nos 3 vps afin de séparer ceux qui doivent être accessibles uniquement en interne et ceux qui doivent être accessibles à la fois à l'intérieur et à l'extérieur de l'entreprise (quitte à parfois séparer certains services comme le web et la db) :<br>
 * Le VPS de Louis regroupe les services internes ainsi que les postes de travail des différentes sections de l'entreprise.
