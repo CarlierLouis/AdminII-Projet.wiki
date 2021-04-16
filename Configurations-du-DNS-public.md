@@ -11,4 +11,4 @@ Ensuite nous lançons le conteneur lié à cette image : <br>
   sameersbn/bind` <br>
 
 ## Configuration
-Lancer le serveur : ```named -c /etc/bind/named.conf -g```
+Lancer le serveur : `named -c /etc/bind/named.conf -g`
