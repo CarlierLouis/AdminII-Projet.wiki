@@ -6,8 +6,8 @@ Construction de l'image docker :<br>
 
 Ensuite nous lançons le conteneur lié à cette image : <br>
 
-```docker run \
-
+```
+docker run \
         --name=bind9 \
         --restart=always \
         --publish 53:53/udp \
