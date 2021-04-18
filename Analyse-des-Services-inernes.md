@@ -17,12 +17,12 @@ L'attribution des adresses IP locales des différents clients présents dans le 
 
 ## Possibilités
 <h3>1) DNS</h3>
-Pour le service DNS, nous avons besoin d'un résolveur ainsi que d'un SOA interne. Nous avons besoin de Bind9 qui va nous aider à configurer et mettre en place le serveur. Qu'est ce que Bind9 ? En voici une rapide description : "Un serveur qui héberge le service DNS est appelé "serveur de noms". Ubuntu est livré par défaut avec BIND (Berkley Internet Naming Daemon), le serveur DNS le plus utilisé sur Internet.". Les différentes comparaisons avec d'autres possibilités de serveur DNS sont décrites dans la section "Analyse du DNS public".<br>
+Pour le service DNS, nous avons besoin d'un résolveur ainsi que d'un SOA interne. Nous avons besoin de Bind9 qui va nous aider à configurer et mettre en place les serveurs. Qu'est ce que Bind9 ? En voici une rapide description : "Un serveur qui héberge le service DNS est appelé "serveur de noms". Ubuntu est livré par défaut avec BIND (Berkley Internet Naming Daemon), le serveur DNS le plus utilisé sur Internet.". Les différentes comparaisons avec d'autres possibilités de serveur DNS sont décrites dans la section "Analyse du DNS public".<br>
 
 <h3>2) Serveur Web</h3><br>
 Plusieurs possibilités s'offrent à nous : Apache, Nginx et IIS.<br>
 
-- Apache est un service web. En voici une description : "The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards.". Le serveur Apache est souvent mis en relation avec la base de données MySQL afin de former un XAMP, WAMP ou MAMP(Linux/Windows/MacOS Apache MySQL PHP).<br>
+- Apache est un service d'hébergement web. En voici une description : "The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards.". Le serveur Apache est souvent mis en relation avec la base de données MySQL afin de former un XAMP, WAMP ou MAMP(Linux/Windows/MacOS Apache MySQL PHP).<br>
 
 - Nginx est un service d'hébergement web open-source, tout comme Apache. Il est le deuxième serveur Web le plus utilisé juste après Apache. Il augmente dans sa popularité de plus en plus et a déjà dépassé Apache sur certains critères.<br>
 
@@ -32,7 +32,7 @@ Plusieurs possibilités s'offrent à nous : Apache, Nginx et IIS.<br>
 La base de données MySQL a été demandée dans le cadre de ce projet.<br>
 
 <h3>4) Web ERP</h3>
-Le site web interne au réseau de l'entreprise doit est dynamique, ce qui veut dire une utilisation en temps réel de la base de données. PHP est un langage utilisé dans le développement web. Il va donc nous aider à intérargir avec la base de données.
+Le site web interne au réseau de l'entreprise doit est dynamique, ce qui veut dire une utilisation en temps réel de la base de données. PHP est un langage utilisé dans le développement web. Il va donc nous aider à interagir avec la base de données. Il est un langage "backend" ce qui permet une lecture et écriture entre le "frontend" et la base de données. PHP est souvent utilisé avec Apache dans la mise en place de serveur "tout en un" comme un WAMP, par exemple, qui regroupe Windows, Apache, MySQL ainsi que PHP.
 
 ## Justifications
 <h3>1) DNS</h3>
