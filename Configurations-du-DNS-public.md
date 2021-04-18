@@ -1,5 +1,5 @@
 ## Installation
-Premièrement nous installons une image docker ayant Bind installé dessus.
+/*Premièrement nous installons une image docker ayant Bind installé dessus.
 
 Le Dockerfile du DNS publique :<br>
 
@@ -27,4 +27,4 @@ docker run \
 ## Configuration
 
 
-Pour lancer le serveur : `named -c /etc/bind/named.conf -g`
+Pour lancer le serveur : `named -c /etc/bind/named.conf -g` */
