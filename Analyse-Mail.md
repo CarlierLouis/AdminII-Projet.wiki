@@ -31,10 +31,10 @@ Pour le protocole SMTP, il existe beaucoup de possibilités comme : Exim, Sendma
 
 ## Justifications
 <h3>IMAP et POP3</h3><br>
-Nous avons avons choisi Dovecot pour sa popularité ainsi que son atout de regrouper les deux protocoles présents. Sa sécurité comprend plusieurs protocoles dont SSL, ce qui permet une meilleure fiabilité.<br>
+Nous avons avons choisi Dovecot pour sa popularité ainsi que son atout de regrouper les deux protocoles présents. Sa sécurité comprend plusieurs protocoles dont SSL, ce qui permet une meilleure fiabilité générale.<br>
 
 <h3>2) SMTP</h3><br>
-Pour le protocole SMTP, nous avons choisi le service Postfix car il est l'outil intégré à Dovecot et est utilisé dans beaucoup de systèmes d'exploitations. Son utilisation dans les systèmes connu, comme Linux, le rend plus fiable.
+Pour le protocole SMTP, nous avons choisi le service Postfix car il est l'outil intégré à Dovecot et est utilisé dans beaucoup de systèmes d'exploitations. Son utilisation dans les systèmes connu, comme Linux, le rend plus fiable pour notre utilisation et permet une plus grande confiance grâce à sa réputation.
 
 ## Sources
 https://support.mozilla.org/fr/kb/differences-imap-pop3#:~:text=IMAP%20et%20POP3%20sont%20des,sont%20conserv%C3%A9s%20sur%20le%20serveur.&text=POP3%20%3A%20les%20nouveaux%20messages%20entrants,de%20r%C3%A9ception)%20sur%20le%20serveur, consulté le 17/03/2021
