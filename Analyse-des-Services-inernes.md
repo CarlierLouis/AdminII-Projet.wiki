@@ -29,7 +29,7 @@ Plusieurs possibilités s'offrent à nous : Apache, Nginx et IIS.<br>
 - IIS est développé par Microsoft et est incorporé à Windows. Il est développé en "ASP"/"ASP.NET". Il est le troisième service web le plus utilisé. Il est donc un outil réservé à l'utilisation de Windows.<br>
 
 <h3>3) Base de données</h3>
-La base de données MySQL a été demandée dans le cadre de ce projet.<br>
+La base de données MySQL a été demandée dans le cadre de ce projet. Il est préférable que la base de données soient présentes en interne dans le réseau car l'utilisation la plus fréquente dans le projet sera l'utilisation du site ERP (interne aux services), et donc le temps des différentes réalisations dans le cadre de l'entreprise doit être optimale. En d'autres termes, si la base de données se trouve rapprochée géographiquement du site, tout ira plus vite pour les employés. <br>
 
 <h3>4) Web ERP</h3>
 Le site web interne au réseau de l'entreprise doit est dynamique, ce qui veut dire une utilisation en temps réel de la base de données. PHP est un langage utilisé dans le développement web. Il va donc nous aider à interagir avec la base de données. Il est un langage "backend" ce qui permet une lecture et écriture entre le "frontend" et la base de données. PHP est souvent utilisé avec Apache dans la mise en place de serveur "tout en un" comme un WAMP, par exemple, qui regroupe Windows, Apache, MySQL ainsi que PHP.
