@@ -32,7 +32,7 @@ Malgré que sa configuration ne soit pas des plus simple, BIND permet donc d'eff
  
 # Eléments de configuration
 - [x] Création/configuration du conteneur Docker.<br>
-- [ ] Installation et configuration de BIND9.<br>
-- [ ] Configuration du SOA externe (avec BIND9).<br>
-- [ ] Configuration du fichier de zone.<br>
+- [x] Installation et configuration de BIND9.<br>
+- [x] Configuration du SOA externe (avec BIND9).<br>
+- [x] Configuration du fichier de zone.<br>
 - [ ] ("Bonus") Fonctionnement du DNS en IPv6.<br>
