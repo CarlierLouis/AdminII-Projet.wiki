@@ -17,12 +17,12 @@ L'attribution des adresses IP locales des différents clients présents dans le 
 
 ## Possibilités
 <h3>1) DNS</h3>
-Pour le service DNS, nous avons besoin d'un résolveur ainsi que d'un SOA interne. Bind9 : "Un serveur qui héberge le service DNS est appelé "serveur de noms". Ubuntu est livré par défaut avec BIND (Berkley Internet Naming Daemon), le serveur DNS le plus utilisé sur Internet.". Les différentes comparaisons avec d'autres possibilités de serveur DNS sont décrites dans la section "Analyse du DNS public".<br>
+Pour le service DNS, nous avons besoin d'un résolveur ainsi que d'un SOA interne. Nous avons besoin de Bind9 qui va nous aider à configurer et mettre en place le serveur. Qu'est ce que Bind9 ? En voici une rapide description : "Un serveur qui héberge le service DNS est appelé "serveur de noms". Ubuntu est livré par défaut avec BIND (Berkley Internet Naming Daemon), le serveur DNS le plus utilisé sur Internet.". Les différentes comparaisons avec d'autres possibilités de serveur DNS sont décrites dans la section "Analyse du DNS public".<br>
 
 <h3>2) Serveur Web</h3><br>
 Plusieurs possibilités s'offrent à nous : Apache, Nginx et IIS.<br>
 
-- Apache : "The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards.". Le serveur Apache est souvent mis en relation avec la base de données MySQL afin de former un XAMP, WAMP ou MAMP(Linux/Windows/MacOS Apache MySQL PHP).<br>
+- Apache est un service web. En voici une description : "The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows. The goal of this project is to provide a secure, efficient and extensible server that provides HTTP services in sync with the current HTTP standards.". Le serveur Apache est souvent mis en relation avec la base de données MySQL afin de former un XAMP, WAMP ou MAMP(Linux/Windows/MacOS Apache MySQL PHP).<br>
 
 - Nginx est un service d'hébergement web open-source, tout comme Apache. Il est le deuxième serveur Web le plus utilisé juste après Apache. Il augmente dans sa popularité de plus en plus et a déjà dépassé Apache sur certains critères.<br>
 
@@ -43,23 +43,23 @@ Apache est un serveur Web qui est fiable et stable. Sa mise en place est peu lab
 
 ## Eléments à mettre en place
 Résolution DNS :<br>
-- Un résolveur DNS est installé et configuré<br>
-- La résolution DNS n'est pas accessible par des machines externes<br>
+- [ ] Un résolveur DNS est installé et configuré<br>
+- [ ] La résolution DNS n'est pas accessible par des machines externes<br>
 
 Zone DNS interne :<br>
-- Un SOA interne est disponible<br>
-- Les différents services internes sont référencés dans la zone interne<br>
-- Une zone reverse est configurée<br>
-- La zone interne n'est pas accessible de l'extérieur<br>
+- [ ] Un SOA interne est disponible<br>
+- [ ] Les différents services internes sont référencés dans la zone interne<br>
+- [ ] Une zone reverse est configurée<br>
+- [ ] La zone interne n'est pas accessible de l'extérieur<br>
 
 Intranet :<br>
-- Le site internet fournis une page HTML simple<br>
-- Il est accessible uniquement via le réseau interne<br>
-- Le site est dynamique grâce à PHP et une base de donnée (MySQL) (Nous pouvons y ajouter des éléments)<br>
+- [ ] Le site internet fournis une page HTML simple<br>
+- [ ] Il est accessible uniquement via le réseau interne<br>
+- [ ] Le site est dynamique grâce à PHP et une base de donnée (MySQL) (Nous pouvons y ajouter des éléments)<br>
 
 Postes utilisateurs :<br>
-- Les postes utilisateurs sont sur des conteneurs docker<br>
-- Les différents postes ont accès aux différents services internes et externes<br>
+- [ ] Les postes utilisateurs sont sur des conteneurs docker<br>
+- [ ] Les différents postes ont accès aux différents services internes et externes<br>
 
 ## Sources 
 https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP, consulté le 14/03/2021
