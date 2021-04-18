@@ -31,7 +31,7 @@ Ce DNS est également très stable, peut être utilisé à la fois comme serveur
 Malgré que sa configuration ne soit pas des plus simple, BIND permet donc d'effectuer toutes les demandes du client et c'est pour cela que nous l'avons choisi.
  
 # Eléments de configuration
-- [V] Création/configuration du conteneur Docker.<br>
+- [x] Création/configuration du conteneur Docker.<br>
 - [ ] Installation et configuration de BIND9.<br>
 - [ ] Configuration du SOA externe (avec BIND9).<br>
 - [ ] Configuration du fichier de zone.<br>
