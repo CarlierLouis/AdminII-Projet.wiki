@@ -12,3 +12,4 @@ Si nous faisons un "dig" sur les différentes parties du projet nous avons :
 - [ ] Le service de VoIP est accessible
 
 Dernière confirmation d'état : 16/04/2021
+![](https://cdn.discordapp.com/attachments/806879253579694134/832557567465095168/unknown.png)
