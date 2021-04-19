@@ -1,3 +1,9 @@
 ## Semaine du 19 avril
+Finaliser l'analyse du prototype (3*) pour arriver à 5* <br>
+Mettre en pace la configuration des services internes (3*) pour arriver à 8* + essayer d'avancer le plus possible dans celle du web public (2*)
 ## Semaine du 26 avril
+Continuer ou modifier les configurations restantes pour valider les 10* <br>
+Documentation 
 ## Semaine du 3 mai
+Sécurisation
+## Semaine du 10 mai
