@@ -11,6 +11,6 @@ Notification dans le discord pour demander de corriger (au plus tard le 24/04).
 ## Semaine du 03/05 au 10/05 (10*)
 - Réalisation de la documentation des services mail et dns publique afin de les présenter le 10/05. (5*)
 
-- Sécurisation des services ... (?) (5*)
+- Sécurisation des services internes et du prototype (?) (5*)
 
 ## Semaine du 10/05 au 17/05 (20*)
