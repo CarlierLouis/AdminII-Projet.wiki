@@ -5,5 +5,6 @@
 -Continuer ou modifier les configurations restantes pour valider les 10* <br>
 -Documentation services internes (3*) et web public (3*) pour arriver à 16*
 ## Semaine du 3 mai
--Sécurisation
+-Sécurisation de ...... pour arriver au 20* du projet
 ## Semaine du 10 mai
+-Finalisation des points pas terminés
