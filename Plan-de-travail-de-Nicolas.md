@@ -1,5 +1,5 @@
 ## Semaine du 19/04 au 26/04 (0*)
-- Finissions des analyses (Services Internes et Mail). (5*)
+- Finitions des analyses (Services Internes et Mail). (5*)
 
 Notification dans le discord pour demander de corriger (au plus tard le 24/04).
 
