@@ -80,3 +80,5 @@ https://www.dovecot.org/, consulté le 28/03/2021
 https://www.hostinger.fr/tutoriels/mail-pop3-smtp-imap, consulté le 28/03/2021
 
 http://linuxconsultant.info/tutorials/linux-mail-server-software.html#:~:text=Postfix%20is%20possibly%20the%20fastest,for%20instance%20Sendmail%20or%20Exim; consulté le 29/03/2021
+
+https://mondedie.fr/d/5750-tuto-installer-un-serveur-de-mail-avec-postfix-dovecot-et-rainloop, consulté le 23/04/2021
