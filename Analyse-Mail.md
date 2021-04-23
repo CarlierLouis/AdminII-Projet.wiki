@@ -35,7 +35,7 @@ Pour le protocole SMTP, il existe beaucoup de possibilités comme : Exim, Sendma
 
 ## Justifications
 <h3>1) IMAP et POP3</h3>
-Nous utiliserons le protocole IMAP dans le cadre de ce projet car nous avons besoin de pouvoir accéder aux mails depuis l'intérieur du réseau et en-dehors. Cela empêche l'utilisation de POP3.<br>
+Nous utiliserons le protocole IMAP dans le cadre de ce projet car nous avons besoin de pouvoir accéder aux mails depuis l'intérieur du réseau et en-dehors. Cela empêche l'utilisation de POP3. Le port d'IMAP est sécurisé sur le port 993.<br>
 
 Ensuite, nous avons avons choisi Dovecot pour sa popularité et sa gratuité. Sa sécurité comprend plusieurs protocoles dont SSL, ce qui permet une meilleure fiabilité générale. Son site internet donne, aussi, plus envie de travailler avec et dans sa documentation.<br>
 
