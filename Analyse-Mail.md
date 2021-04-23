@@ -1,11 +1,11 @@
 ## Besoins techniques
-Dans le cadre de ce projet, nous avons besoin d'une installation de différents services permettant le lien entre un client externe (ou interne) et un autre client interne à l'entreprise. Pour ce faire nous devons installer un DNS, un service SMTP et un service POP3/IMAP. Le service DNS est géré dans les sections "DNS" et "Services internes". Il faut implémenter une adresse contact@l1-1.ephec-ti.be.<br>
+Dans le cadre de ce projet, nous avons besoin d'une installation de différents services permettant le lien entre un client externe (ou interne) avec un autre client interne à l'entreprise. Pour ce faire, nous devons installer un DNS, un service SMTP et un service POP3/IMAP. Le service DNS est géré dans les sections "DNS" et "Services internes". Il faut implémenter une adresse contact@l1-1.ephec-ti.be.<br>
 
 Le service mail fournit une adresse mail à chacun des employés sous la forme de nom.prenom@woodytoys.be. Deux adresses sont les références pour l'entreprise :<br>
 - contact@woodytoys.be qui est l'adresse du secrétariat<br>
 - b2b@woodytoys.be est l'adresse pour les commerciaux<br>
 
-Les employés peuvent avoir accès à leurs mail via un client mail dans l'entreprise comme en-dehors. Nous avons donc besoin d'un MUA (Mail User Agent).<br>
+Les employés peuvent avoir accès à leurs mail via un client mail dans l'entreprise ou en-dehors. Nous avons donc besoin d'un MUA (Mail User Agent).<br>
 
 ## Possibilités
 
