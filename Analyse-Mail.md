@@ -9,14 +9,20 @@ Les employés peuvent avoir accès à leurs mail via un client mail dans l'entre
 
 ## Possibilités
 
-<h3>1) IMAP et POP3</h3><br>
+<h3>1) IMAP et POP3</h3>
+D'abord, nous devons savoir quel protocole nous souhaitons utiliser : 
+
+- IMAP permet de récupérer les mails directement sur le serveur. Cela a, comme avantage, de pouvoir gérer les mails depuis plusieurs interfaces différentes.
+
+- POP3 permet de gérer localement (directement sur l'appareil client) les mails. Cela a, comme avantage, de pouvoir gérer ses mails qui sont stockés, gérer son espace de stockage et les changements appliqués (exemple : changements de fournisseur d'hébergement mail). 
+
 Pour les protocoles IMAP et POP3, il existe beaucoup de possibilités différentes mais il certains d'entre eux reprennent les deux protocoles en un. En voici deux : Dovecot et Courier Mail Server.<br>
 
-- Dovecot est un serveur IMAP et POP3. Il est très réputé pour son service IMAP qui est utilisé à plus de 57% dans le monde (plus de 3 millions de machines). Il offre plusieurs méthodes d'identification comme par exemple NTLM de chez Microsoft (protocole), ce qui le rend plus fiable. Il est simple d'utilisation, peut être vite mis en place et utilise peu de capacité de mémoire. Il intègre un MUA.<br>
+- Dovecot est un serveur IMAP et POP3. Il est très réputé pour son service IMAP qui est utilisé à plus de 57% dans le monde (plus de 3 millions de machines). Dovecot à été créé pour offrir un système sécurisé. Il offre plusieurs méthodes d'identification comme par exemple NTLM de chez Microsoft (protocole), ce qui le rend plus fiable. Il est simple d'utilisation, peut être vite mis en place et utilise peu de capacité de mémoire. Il intègre un MUA. Son site internet ainsi que sa documentation sont toujours mis à jour et présentent bien (<a href="https://www.dovecot.org/">Dovecot</a>).<br>
 
-- Courier Mail Server est un serveur qui offre les protocoles IMAP, POP3, ESMTP et SMAP (Simple Mail Access Protocol). Il est moins utilisé car son utilisation est plus simple : "It is best known for its IMAP server component.".<br>
+- Courier Mail Server est un serveur qui offre les protocoles IMAP, POP3, ESMTP et SMAP (Simple Mail Access Protocol). Il est moins utilisé car son utilisation est plus simple : "It is best known for its IMAP server component.". Son site web n'est plus spécialement attirant, visuellement (<a href="http://www.courier-mta.org/">Courier Mail Server</a>). De plus, le site n'est pas sécurisé.<br>
 
-<h3>2) SMTP</h3><br>
+<h3>2) SMTP</h3>
 Pour le protocole SMTP, il existe beaucoup de possibilités comme : Exim, Sendmail, Qmail ou Postfix.<br>
 
 - Exim est un service devenu populaire grâce au système d'ACL (Access Control List) permettant la limitation d'accès à différents points de réseaux définis. Cela permet d'éviter toute sorte d'attaque de piratage à l'intérieur même d'un réseau. Il intègre une bibliothèque PCRE ("Perl Compatible Regular Expression : expressions régulières compatibles avec le langage Perl") qui est devenue populaire dans d'autres systèmes grâce à Perl qui est un language très puissant.<br>
@@ -25,14 +31,19 @@ Pour le protocole SMTP, il existe beaucoup de possibilités comme : Exim, Sendma
 
 - Qmail est un service qui est simple d'utilisation et sécurisé. Les versions présentes sont les versions 1.03 (proviendrais de 1998) et 1.06 (2007). Cela rend le choix plus simple de par le fait que l'état actuel du programme n'est peut-être plus sûr. Leur site internet est très simpliste et relate une dernière date de 2005.<br>
 
-- Postfix est un service qui est donné sous licence libre d'IBM. Il est le système de mail par défaut de plusieurs systèmes d'exploitation comme Mac OS X, Linux ou encore AIX (IBM). C'est un MTA (Mail Transfer Agent : logiciel pour serveur de transmission de courriers électroniques). Il est très sécurisé  grâce à son accès difficile au "root" (administateur) du serveur pour les hackeurs.
+- Postfix est un service qui est donné sous licence libre d'IBM. Il est le système de mail par défaut de plusieurs systèmes d'exploitation comme Mac OS X, Linux ou encore AIX (IBM). C'est un MTA (Mail Transfer Agent : logiciel pour serveur de transmission de courriers électroniques). Il est très sécurisé  grâce à son accès difficile au "root" (administateur) du serveur pour les hackeurs. Il propose un logiciel visuel de "boîte mail", PostixAdmin.
 
 ## Justifications
 <h3>1) IMAP et POP3</h3>
-Nous avons avons choisi Dovecot pour sa popularité ainsi que son atout de regrouper les deux protocoles présents. Sa sécurité comprend plusieurs protocoles dont SSL, ce qui permet une meilleure fiabilité générale.<br>
+Nous utiliserons le protocole IMAP dans le cadre de ce projet car nous avons besoin de pouvoir accéder aux mails depuis l'intérieur du réseau et en-dehors. Cela empêche l'utilisation de POP3.
+
+Ensuite, nous avons avons choisi Dovecot pour sa popularité ainsi que son atout de regrouper les deux protocoles présents. Sa sécurité comprend plusieurs protocoles dont SSL, ce qui permet une meilleure fiabilité générale. Son site internet donne, aussi, plus envie de travailler avec et dans sa documentation.<br>
 
 <h3>2) SMTP</h3>
 Pour le protocole SMTP, nous avons choisi le service Postfix car il est l'outil intégré à Dovecot et est utilisé dans beaucoup de systèmes d'exploitations. Son utilisation dans les systèmes connu, comme Linux, le rend plus fiable pour notre utilisation et permet une plus grande confiance grâce à sa réputation.
+
+<h3>3) MUA (Mail User Agent)</h3>
+Postfix possède un MUA : PostfixAdmin. L'utilisation de son MTA permet une facilité d'installation et de configuration sur le serveur.
 
 ## Etape de réalisation
 Il y a plusieurs étapes à réaliser pour que le service mail soit accepté :
