@@ -45,7 +45,7 @@ Pour le protocole SMTP, nous avons choisi le service Postfix car il est l'outil 
 <h3>3) MUA (Mail User Agent)</h3>
 Postfix possède un MUA : PostfixAdmin. L'utilisation de son MTA permet une facilité d'installation et de configuration sur le serveur.
 
-## Etape de réalisation
+## Etapes de réalisations
 Il y a plusieurs étapes à réaliser pour que le service mail soit accepté :
 - [ ] Installer Postfix pour envoyer les mails
 - [ ] Installer Dovecot pour recevoir les mails
