@@ -28,10 +28,10 @@ Pour le protocole SMTP, il existe beaucoup de possibilités comme : Exim, Sendma
 - Postfix est un service qui est donné sous licence libre d'IBM. Il est le système de mail par défaut de plusieurs systèmes d'exploitation comme Mac OS X, Linux ou encore AIX (IBM). C'est un MTA (Mail Transfer Agent : logiciel pour serveur de transmission de courriers électroniques). Il est très sécurisé  grâce à son accès difficile au "root" (administateur) du serveur pour les hackeurs.
 
 ## Justifications
-<h3>IMAP et POP3</h3><br>
+<h3>1) IMAP et POP3</h3>
 Nous avons avons choisi Dovecot pour sa popularité ainsi que son atout de regrouper les deux protocoles présents. Sa sécurité comprend plusieurs protocoles dont SSL, ce qui permet une meilleure fiabilité générale.<br>
 
-<h3>2) SMTP</h3><br>
+<h3>2) SMTP</h3>
 Pour le protocole SMTP, nous avons choisi le service Postfix car il est l'outil intégré à Dovecot et est utilisé dans beaucoup de systèmes d'exploitations. Son utilisation dans les systèmes connu, comme Linux, le rend plus fiable pour notre utilisation et permet une plus grande confiance grâce à sa réputation.
 
 ## Etape de réalisation
