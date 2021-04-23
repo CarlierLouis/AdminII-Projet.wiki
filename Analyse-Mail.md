@@ -37,7 +37,7 @@ Pour le protocole SMTP, il existe beaucoup de possibilités comme : Exim, Sendma
 <h3>1) IMAP et POP3</h3>
 Nous utiliserons le protocole IMAP dans le cadre de ce projet car nous avons besoin de pouvoir accéder aux mails depuis l'intérieur du réseau et en-dehors. Cela empêche l'utilisation de POP3. Le port d'IMAP est sécurisé sur le port 993.<br>
 
-Ensuite, nous avons avons choisi Dovecot pour sa popularité et sa gratuité. Sa sécurité comprend plusieurs protocoles dont SSL, ce qui permet une meilleure fiabilité générale. Son site internet donne, aussi, plus envie de travailler avec et dans sa documentation.<br>
+Ensuite, nous avons avons choisi Dovecot pour sa popularité et sa gratuité. Sa sécurité a été créé pour être sécurisé et comprend plusieurs protocoles dont SSL, ce qui permet une meilleure fiabilité générale. Son site internet donne, aussi, plus envie de travailler avec et dans sa documentation.<br>
 
 <h3>2) SMTP</h3>
 Pour le protocole SMTP, nous avons choisi le service Postfix car il est l'outil intégré à Dovecot et est utilisé dans beaucoup de systèmes d'exploitations. Son utilisation dans les systèmes connu, comme Linux, le rend plus fiable pour notre utilisation et permet une plus grande confiance grâce à sa réputation.
@@ -53,6 +53,8 @@ Il y a plusieurs étapes à réaliser pour que le service mail soit accepté :
 - [ ] Configurer Dovecot
 - [ ] Créer les mails de références de l'entreprise (contact et b2b)
 - [ ] Créer les mails pour les différents employés
+- [ ] Le mail est accessible depuis l'intérieur du réseau
+- [ ] Le mail est accessible depuis l'extérieur du réseau
 
 ## Sources
 https://support.mozilla.org/fr/kb/differences-imap-pop3#:~:text=IMAP%20et%20POP3%20sont%20des,sont%20conserv%C3%A9s%20sur%20le%20serveur.&text=POP3%20%3A%20les%20nouveaux%20messages%20entrants,de%20r%C3%A9ception)%20sur%20le%20serveur, consulté le 17/03/2021
