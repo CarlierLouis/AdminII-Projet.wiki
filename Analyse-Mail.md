@@ -18,7 +18,7 @@ D'abord, nous devons savoir quel protocole nous souhaitons utiliser :
 
 Pour les protocoles IMAP et POP3, il existe beaucoup de possibilités différentes mais il certains d'entre eux reprennent les deux protocoles en un. En voici deux : Dovecot et Courier Mail Server.<br>
 
-- Dovecot est un serveur IMAP et POP3. Il est très réputé pour son service IMAP qui est utilisé à plus de 57% dans le monde (plus de 3 millions de machines). Dovecot à été créé pour offrir un système sécurisé. Il offre plusieurs méthodes d'identification comme par exemple NTLM de chez Microsoft (protocole), ce qui le rend plus fiable. Il est simple d'utilisation, peut être vite mis en place et utilise peu de capacité de mémoire. Il intègre un MUA. Son site internet ainsi que sa documentation sont toujours mis à jour et présentent bien (<a href="https://www.dovecot.org/">Dovecot</a>).<br>
+- Dovecot est un serveur IMAP et POP3 open source. Il est très réputé pour son service IMAP qui est utilisé à plus de 57% dans le monde (plus de 3 millions de machines). Dovecot à été créé pour offrir un système sécurisé. Il offre plusieurs méthodes d'identification comme par exemple NTLM de chez Microsoft (protocole), ce qui le rend plus fiable. Il est simple d'utilisation, peut être vite mis en place et utilise peu de capacité de mémoire. Il intègre un MUA. Son site internet ainsi que sa documentation sont toujours mis à jour et présentent bien (<a href="https://www.dovecot.org/">Dovecot</a>).<br>
 
 - Courier Mail Server est un serveur qui offre les protocoles IMAP, POP3, ESMTP et SMAP (Simple Mail Access Protocol). Il est moins utilisé car son utilisation est plus simple : "It is best known for its IMAP server component.". Son site web n'est plus spécialement attirant, visuellement (<a href="http://www.courier-mta.org/">Courier Mail Server</a>). De plus, le site n'est pas sécurisé.<br>
 
@@ -37,7 +37,7 @@ Pour le protocole SMTP, il existe beaucoup de possibilités comme : Exim, Sendma
 <h3>1) IMAP et POP3</h3>
 Nous utiliserons le protocole IMAP dans le cadre de ce projet car nous avons besoin de pouvoir accéder aux mails depuis l'intérieur du réseau et en-dehors. Cela empêche l'utilisation de POP3.<br>
 
-Ensuite, nous avons avons choisi Dovecot pour sa popularité ainsi que son atout de regrouper les deux protocoles présents. Sa sécurité comprend plusieurs protocoles dont SSL, ce qui permet une meilleure fiabilité générale. Son site internet donne, aussi, plus envie de travailler avec et dans sa documentation.<br>
+Ensuite, nous avons avons choisi Dovecot pour sa popularité et sa gratuité. Sa sécurité comprend plusieurs protocoles dont SSL, ce qui permet une meilleure fiabilité générale. Son site internet donne, aussi, plus envie de travailler avec et dans sa documentation.<br>
 
 <h3>2) SMTP</h3>
 Pour le protocole SMTP, nous avons choisi le service Postfix car il est l'outil intégré à Dovecot et est utilisé dans beaucoup de systèmes d'exploitations. Son utilisation dans les systèmes connu, comme Linux, le rend plus fiable pour notre utilisation et permet une plus grande confiance grâce à sa réputation.
