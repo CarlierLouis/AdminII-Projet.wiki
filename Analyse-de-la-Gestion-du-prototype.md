@@ -8,7 +8,7 @@ Donc cette zone contient le SOA interne, le résolveur, le site Web erp ainsi qu
 * <h3>La zone DMZ : </h3>
 DMZ ou "zone démilitarisée" est la zone dans laquelle se trouve les services qui doivent être accessibles à la fois à l'intérieur et à l'extérieur de l'entreprise.<br><br>
 Dans cette zone, nous avons le SOA externe, le service Mail, les 2 sites web de l'entreprise "www.woodytoys.be + 
-b2b.woodytoys.be" ainsi que le service VoIp.<br>
+b2b.woodytoys.be" ainsi que le service VoIp. Comme vu au cours, positionner le service mail dans la zone DMZ permet une sécurité du service plus grande.<br>
 * <h3>La zone où sont regroupé les différents postes de travail des différentes sections de la société : </h3>
 Cette zone se compose de plusieurs sous-réseaux représentant les différentes parties "physiques" de l'entreprise (atelier, direction ,commerciaux ,compta, secrétariat).<br><br><br><br>
 # Schéma du prototype
