@@ -1,6 +1,9 @@
-# 0) Plans de travails
+# Plans de travails
 * <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/Plan-de-travail-de-Nicolas">Plan de travail de Nicolas</a>
 * <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/Plan-de-travail-de-Louis">Plan de travail de Louis</a>
+# Schémas
+* <a href="https://user-images.githubusercontent.com/63374771/115989999-4e8bfb80-a5c1-11eb-8b28-736ece7f6207.png">Schéma du réseau WoodyToys</a>
+* <a href="https://user-images.githubusercontent.com/63374771/115989985-42a03980-a5c1-11eb-99d4-0054f02d43f2.png">Schéma du prototype</a>
 # 1) DNS public
 * <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/Analyse-du-DNS-public">Analyse du DNS public</a>
 * <a href="https://github.com/CarlierLouis/AdminII-Projet/wiki/Configurations-du-DNS-public">Configuration du DNS public</a>
