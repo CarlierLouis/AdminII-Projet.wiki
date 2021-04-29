@@ -4,14 +4,14 @@ Pour la gestion des services relatifs au réseau interne, nous regroupons tous l
 # Etat d'avancement / de fonctionnement des services internes
 
 Résolution DNS :<br>
-- [ ] Un résolveur DNS est installé et configuré<br>
-- [ ] La résolution DNS n'est pas accessible par des machines externes<br>
+- [x] Un résolveur DNS est installé et configuré<br>
+- [x] La résolution DNS n'est pas accessible par des machines externes<br>
 
 Zone DNS interne :<br>
-- [ ] Un SOA interne est disponible<br>
-- [ ] Les différents services internes sont référencés dans la zone interne<br>
-- [ ] Une zone reverse est configurée<br>
-- [ ] La zone interne n'est pas accessible de l'extérieur<br>
+- [x] Un SOA interne est disponible<br>
+- [x] Les différents services internes sont référencés dans la zone interne<br>
+- [x] Une zone reverse est configurée<br>
+- [x] La zone interne n'est pas accessible de l'extérieur<br>
 
 Intranet :<br>
 - [ ] Le site internet fournis une page HTML simple<br>
