@@ -12,7 +12,7 @@ b2b.woodytoys.be" ainsi que le service VoIp. Comme vu au cours, positionner le s
 * <h3>La zone où sont regroupé les différents postes de travail des différentes sections de la société : </h3>
 Cette zone se compose de plusieurs sous-réseaux représentant les différentes parties "physiques" de l'entreprise (atelier, direction ,commerciaux ,compta, secrétariat).<br><br><br><br>
 # Schéma du prototype
-![](https://user-images.githubusercontent.com/63374771/115989985-42a03980-a5c1-11eb-99d4-0054f02d43f2.png)<br><br>
+![](https://user-images.githubusercontent.com/63374771/119326943-bdbd4400-bc82-11eb-9eb4-2488d62935c1.png)<br><br>
 Voici le schéma de notre prototype : <br><br>
 Nous avons décider de répartir les différents services à mettre en place sur nos 3 vps afin de séparer ceux qui doivent être accessibles uniquement en interne et ceux qui doivent être accessibles à la fois à l'intérieur et à l'extérieur de l'entreprise (quitte à parfois séparer certains services comme le web et la db) :<br>
 * Le VPS de Louis regroupe les services internes, le service web ainsi que les postes de travail des différentes sections de l'entreprise.
