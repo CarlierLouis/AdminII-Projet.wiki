@@ -22,4 +22,8 @@ Nous avons également pris la décision de travailler avec Docker afin de "stock
 
 # Transposabilité des configurations
 Nos différentes configurations réalisées lors de ce prototype seront facilement transposable vers la "réelle" entreprise.<br><br>
-En effet, ces différents fichiers de configuration accessibles sur notre github seront triés de manière claire en fonction du service auquel ils se rapportent.
+En effet, ces différents fichiers de configuration accessibles sur notre github seront triés de manière claire en fonction du service auquel ils se rapportent.<br><br>
+Seul petit bémol, nous avons implémenter les différents services dans des containers docker, ce qui ne sera pas le cas pour le client. Ceci n'est pas un gros problèmes, mais il est important de préciser que certaines configurations ne se feront pas exactement de la même manière:<br>
+* Premièrement, les différents outils implémentés dans les Dockerfiles (via la syntaxe Docker "RUN") et installés dans les différents containers lors du lancement de ceux-ci devront être installer manuellement un à un ou lancer via un script. 
+* Ensuite, lors du lancement d'un container Docker simulant une machine, la mise en place du dns se fait directement au démarrage ("docker run ...") via le paramètre "--dns" suivit de l'adresse du dns utilisé. Lors de l'implémentation pour le client, le dns utilisé par une machine devra être préciser manuellement dans le fichier "/etc/resolv.conf". 
+* Pour finir, même si le contenu des fichiers de configuration resteront identiques, la structure des dossiers et fichiers pourrait être à revoir lors de la réelle implémentations des services. En effet, si l'arborescence de la future machine n'est pas exactement la même que celle actuelle adaptée en fonction de nos VPS ainsi que des containers docker, quelques modifications s'imposeront.
