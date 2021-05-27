@@ -39,9 +39,9 @@ CMD ["named", "-c", "/etc/bind/named.conf", "-g"]
 ```
 
 Afin de créer l'image à partir du conteneur dans le fichier courant, nous utilisons la commande suivante :
-````bash
+```bash
 docker build -t soa-pub .
-bash
+
 ```
 
 Et nous démarrons le conteneur sur base de l'image que nous venons de créer et en ouvrant les ports TCP et UDP :
