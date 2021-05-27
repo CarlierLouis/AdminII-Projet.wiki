@@ -135,7 +135,7 @@ named-checkzone l1-1.ephec-ti.be l1-1.ephec-ti.be //Vérifie si le fichier de zo
 ```
 
 Deuxièmement, si nous n'avons rien modifié nous pouvons vérifier les logs du serveur depuis l'extérieur du conteneur :
-````bash
+```bash
 docker log <nom du conteneur>
 ```
 
