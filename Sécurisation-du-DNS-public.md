@@ -1,3 +1,11 @@
+# Introduction
+Tous service informatique peut se faire attaquer de différentes manières afin de récolter des données, éteindre les serveurs, ... Ici, le DNS connaît deux grandes familles d'attaques : 
+* Le DNS spoofing
+* Le DNS cache poisonning
+Le premier consiste a se faire passer pour quelqu'un d'autre afin de récupérer le numéro d'identification du DNS. Le second consiste a une redirection du client vers le pirate ou des sites de phishing. <br><br>
+
+Ici, nous allons installer le DNSSEC qui est une sécurisation de l'authentification du DNS en créant des clés publiques et des clés privés. Sans les clés privées, les pirates auront plus de difficultés à détourner le DNS.
+
 # Configuration de la sécurisation DNSSEC
 Dans le fichier de configuration de bind "named.conf" nous ajoutons les lignes d'options suivantes : 
 ```bash
