@@ -125,6 +125,15 @@ named -g
 docker stop <nom du conteneur>
 docker start <nom du conteneur>
 ```
+# Mise à jour
+Pour mettre à jour bind, il est conseillé de copier les fichiers de configurations et d'utiliser les commandes suivantes :
+```bash
+sudo apt update && sudo apt upgrade -y
+sudo apt install bind
+```
+
+Après il suffit de remettre les fichiers copiés.
+
 
 # Informations nécessaires pour le Troubleshooting
 Dans le cas ou un problème survient, il faut vérifier les fichiers de logs ou alors exécuter des commandes spécifiques en fonction du cas.<br>
