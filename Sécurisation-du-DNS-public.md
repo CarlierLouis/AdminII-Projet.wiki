@@ -1,5 +1,5 @@
 # Introduction
-Tous service informatique peut se faire attaquer de différentes manières afin de récolter des données, éteindre les serveurs, ... Ici, le DNS connaît deux grandes familles d'attaques (<a href="https://www.it-connect.fr/chapitres/dns-et-securite-quels-sont-les-risques/">1</a>) : 
+Tout service informatique peut se faire attaquer de différentes manières afin de récolter des données, éteindre les serveurs, ... Ici, le DNS connaît deux grandes familles d'attaques (<a href="https://www.it-connect.fr/chapitres/dns-et-securite-quels-sont-les-risques/">1</a>) : 
 * Le DNS spoofing
 * Le DNS cache poisonning<br>
 
