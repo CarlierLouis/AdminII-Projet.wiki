@@ -10,6 +10,10 @@ Ici, nous allons installer le DNSSEC qui est une sécurisation de l'authentifica
 # Configuration de la sécurisation DNSSEC (<a href="https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/">3</a>)
 Dans le fichier de configuration de bind "named.conf" nous ajoutons les lignes d'options suivantes : 
 ```bash
+allow-transfer { 
+	none; //Refus du transfert de zone
+};
+
 dnssec-enable yes;
 dnssec-validation auto;
 ```
