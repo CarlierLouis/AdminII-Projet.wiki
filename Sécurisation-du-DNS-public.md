@@ -1,13 +1,13 @@
 # Introduction
-Tous service informatique peut se faire attaquer de différentes manières afin de récolter des données, éteindre les serveurs, ... Ici, le DNS connaît deux grandes familles d'attaques : 
+Tous service informatique peut se faire attaquer de différentes manières afin de récolter des données, éteindre les serveurs, ... Ici, le DNS connaît deux grandes familles d'attaques<a href="https://www.it-connect.fr/chapitres/dns-et-securite-quels-sont-les-risques/">(1)</a> : 
 * Le DNS spoofing
 * Le DNS cache poisonning<br>
 
 Le premier consiste a se faire passer pour quelqu'un d'autre afin de récupérer le numéro d'identification du DNS. Le second consiste a une redirection du client vers le pirate ou des sites de phishing. <br><br>
 
-Ici, nous allons installer le DNSSEC qui est une sécurisation de l'authentification du DNS en créant des clés publiques et des clés privés. Sans les clés privées, les pirates auront plus de difficultés à détourner le DNS.
+Ici, nous allons installer le DNSSEC qui est une sécurisation de l'authentification du DNS en créant des clés publiques et des clés privés. Sans les clés privées, les pirates auront plus de difficultés à détourner le DNS (<a href="https://www.icann.org/resources/pages/dnssec-what-is-it-why-important-2019-03-20-fr#:~:text=Afin%20de%20comprendre%20les%20extensions,noms%20de%20domaine%20(%20DNS%20).">2</a>).
 
-# Configuration de la sécurisation DNSSEC
+# Configuration de la sécurisation DNSSEC (<a href="https://blog.apnic.net/2019/05/23/how-to-deploying-dnssec-with-bind-and-ubuntu-server/">3</a>)
 Dans le fichier de configuration de bind "named.conf" nous ajoutons les lignes d'options suivantes : 
 ```bash
 dnssec-enable yes;
