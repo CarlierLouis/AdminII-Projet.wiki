@@ -129,7 +129,7 @@ docker start <nom du conteneur>
 Pour mettre à jour bind, il est conseillé de copier les fichiers de configurations et d'utiliser les commandes suivantes :
 ```bash
 sudo apt update && sudo apt upgrade -y
-sudo apt install bind
+sudo apt install bind9
 ```
 
 Après il suffit de remettre les fichiers copiés.
