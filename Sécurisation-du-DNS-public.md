@@ -11,7 +11,8 @@ Ensuite nous générons des clés KSK (Key Signing Key) et ZSK (Zone Signing Key
 dnssec-keygen -a RSASHA256 -b 2048 -f KSK l1-1.ephec-ti.be
 dnssec-keygen -a RSASHA256 -b 1024 l1-1.ephec-ti.be
 ``` 
-Il y a donc 2 clés publics et 2 clés privées.<br><br>
+Il y a donc 2 clés publics et 2 clés privées.
+Pour plus de facilité, nous pouvons renommer les clés afin de les retrouver plus facilement dans la suite de la configuration.<br><br>
 
 Après cette étape, nous pouvons indiquer au fichier de zone quelles sont les clés publics : 
 ```bash
