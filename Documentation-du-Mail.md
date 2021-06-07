@@ -49,16 +49,20 @@ service postfix restart
 ```
 
 ### Suppression d'un utilisateur
-Pour supprimer un compte, il faut exécuter la commande suivante:
+Pour supprimer le compte d'un utilisateur, il faut exécuter la commande suivante:
 ```bash
 userdel -f <nom d'utilisateur>
+```
+Mais pour supprimer le le compte et le répertoire personnel de l'utilisateur, il faut rajouter l'option "-r":
+```bash
+userdel -r <nom_utilisateur>
 ```
 
 # Mise à jour 
 Pour mettre à jour Postfix il faut exécuter les commandes suivantes:
 ```bash
-sudo apt-get update && sudo apt-get upgrade
-sudo apt install postfix
+sudo apt-get update
+sudo apt-get upgrade postfix
 ```
 Pour mettre à jour Dovecot, en fonction de la version ou nous nous trouvons, l'amélioration vers une version ultérieur dépend. Les différentes possibilités sont accessibles dans la documentation du <a href="https://doc.dovecot.org/installation_guide/upgrading/">site officiel</a>.
 
@@ -87,5 +91,11 @@ Et vérifier la bonne configuration de Dovecot :
 tail /var/log/upstart/dovecot.log
 ```
  
-# Problème principal
-La configuration de ce serveur est complexe et le fait qu'une action ne se produit pas est difficile à comprendre malgré les possibilités de troubleshooting. Les seuls manières de régler les problèmes apparents est d'utiliser les outils de débogage ainsi que le web. Il faut avancer un peu à l'aveugle si aucune information nous permet de comprendre le problème et sa résolution.
+# Problème principal et Erreurs fréquentes
+La configuration de ce serveur est complexe et le fait qu'une action ne se produit pas est difficile à comprendre malgré les possibilités de troubleshooting. Les seuls manières de régler les problèmes apparents est d'utiliser les outils de débogage ainsi que le web. Il faut avancer un peu à l'aveugle si aucune information nous permet de comprendre le problème et sa résolution.<br>
+## Erreur à éviter:
+* Contourner le blocage du port 25, en effet il est courant que ce port soit bloqué par les fournisseurs internet.<br>
+Si on se retrouve dans ce cas de figure, il suffit simplement de dire à postfix d'écouter sur un autre port.<br><br>
+* Avec postfix, les tests d'envois de mails vers une boite Hotmail est déconseillé, en effet il s'avère que bien souvent, leur serveur reçoive les mails, mais ne les affiche jamais. Privilégions par exemple Gmail pour faire nos tests.<br><br>
+* Une autre erreur qui revient souvent si on souhaite utiliser un environnement chroot est l'activation du chroot dans le fichier master.cf sans passer par la mise en place de l'environnement chroot. En effet si on fait cela tous les fichiers nécessaires ne seront pas installés.<br><br>
+* Cela peut paraitre stupide mais il est conseillé de vérifier si la boite mail n'est pas remplie, en effet si c'est le cas les mails ne seront pas reçu.
