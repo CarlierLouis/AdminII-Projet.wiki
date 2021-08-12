@@ -1,1 +1,1 @@
-[Envoi mail externe](https://user-images.githubusercontent.com/78424029/129209043-b56b0a67-76cb-48d8-9b1f-be61e074fba4.mp4)
+Cette [vidéo](https://user-images.githubusercontent.com/78424029/129209043-b56b0a67-76cb-48d8-9b1f-be61e074fba4.mp4) montre l'envoi de mail depuis une adresse mail externe vers le compte contact@l1-1.ephec-ti.be du serveur mail.
