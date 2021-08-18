@@ -22,3 +22,12 @@ Voici une liste des mesures à mettre en place afin de contrer les risques prés
 - Pour chiffrer les échanges mails, il faut utiliser des protocoles sécurisé d'imap et smtp. Par défaut les ports utilisés sont 25 (stmp) et 143 (imap). Dans une utilisation sécurisée nous devrions utiliser les ports 465 (smtp SSL) et 993 (imap SSL/TLS ou IMAPS). Ce sont les chiffrements SSL et TLS qui permettent les échanges cryptés.
 ## Contre-mesures mises en place dans la configuration du service mail
 Nous avons installé certaines solutions de contre-mesures afin de sécuriser le serveur mail. Nous le sécurisons avec DKIM, SPF, DMARC, Spamassassin (anti-spam), SSL et TLS. Toutes ces solutions nous sont utiles dans le cryptage des informations, les signatures électroniques, la vérification des bonnes informations et la protection contre les spam.
+
+## SPF
+![Preuve de fonctionnement SPF](https://cdn.discordapp.com/attachments/806879253579694134/877570928995868723/MX_SPF.PNG)
+
+## DKIM
+![Preuve de fonctionnement DKIM](https://cdn.discordapp.com/attachments/806879253579694134/877570926764507226/MX_DKIM.PNG)
+
+## DMARC
+![Preuve de fonctionnement DMARC](https://cdn.discordapp.com/attachments/806879253579694134/877572033783955486/MX_DMARC.PNG)
