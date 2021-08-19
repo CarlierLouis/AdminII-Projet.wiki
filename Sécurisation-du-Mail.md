@@ -1,4 +1,3 @@
-# Sécurisation du mail
 ## Liste des risques des serveurs mail
 Les risques compromettant la bonne utilisation ou les accès à certains services sont nombreux. Les services mail n'y échappent pas et c'est pourquoi il existe des moyens permettant la diminution, voir la suppression, des risques.
 <br>
